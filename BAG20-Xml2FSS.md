@@ -15,7 +15,7 @@ The data structure used is similar to the BAG, with one major exception. As the 
 
 1. Download the .zip from <https://www.kadaster.nl/-/kosteloze-download-bag-2.0-extract>. Extract the zip file to zip files for each BAG object type. DO ONLY EXTRACT THE *LIG*, *NUM*, *OPR*, *PND*, *STA*, *VBO*, *WPL* ZIP FILES !
 2. Extract the xml files from the zip files per BAG object type to a local folder, with naming convention: _%SourceDataDir%/BAG20/date/NGR_:
-     - The _%SourceDataDir%_ is a [placeholder ](https://github.com/ObjectVision/GeoDMS/wiki/Folders-and-Placeholders) for the SourceData folder on your local disk. By default the path: _C:/SourceData_ is used. You can choose another path for your SourceData, but then you have to configure this new path in the [GeoDMS GUI](https://github.com/ObjectVision/GeoDMS/wiki/GeoDMS-GUI), Menu Option: Tools > Otions > Advanced Tab > SourceDataDir control.
+     - The _%SourceDataDir%_ is a [placeholder](https://github.com/ObjectVision/GeoDMS/wiki/Folders-and-Placeholders) for the SourceData folder on your local disk. By default the path: _C:/SourceData_ is used. You can choose another path for your SourceData, but then you have to configure this new path in the [GeoDMS GUI](https://github.com/ObjectVision/GeoDMS/wiki/GeoDMS-GUI), menu option: Tools > Otions > Advanced Tab > SourceDataDir control.
      - Use for the date placeholder the date of your download with as format: _yyyymmdd_.
      - The subfoldername _NGR _stands for: _Nationaal GeoRegister_.
 3. Make sure all zip files are extracted (your NGR subfolder need to have more than 3.000 xml files).
@@ -32,7 +32,7 @@ The data structure used is similar to the BAG, with one major exception. As the 
 If updating item: MaakFSSBestanden results in an error, check:
 
 1.  if you have unzipped all zip files, your NGR subfolder should contain more than 3.000 xml files.
-2.  if your %SourceDataDir% placeholder refers to the actual physical path containing the subfolder (BAG20/date/NGR) with the xml files. If this is not the case, configure the path for your %SourceDataDir% in the GeoDMSGUI > Tools >Options > SourceDataDir control.
+2.  if your %SourceDataDir% placeholder refers to the actual physical path containing the subfolder (BAG20/date/NGR) with the xml files. If this is not the case, configure the path for your %SourceDataDir% in the GeoDMS GUI: menu option: Tools > Otions > Advanced Tab > SourceDataDir control.
 
 Ignore the error(s) and reload the configuration file.
 
