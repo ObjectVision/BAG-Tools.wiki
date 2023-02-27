@@ -1,4 +1,4 @@
-[<File:BAG_pand_vbo_w500.png>](File:BAG_pand_vbo_w500.png "wikilink")
+[[images/BAG_pand_vbo_w500.png]]
 
 *BAG panden (blauwe vlakken) en verblijfsobjecten (groene puntlokaties)*
 
