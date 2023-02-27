@@ -15,9 +15,9 @@ The data structure used is similar to the BAG, with one major exception. As the 
 
 1. Download the .zip from <https://www.kadaster.nl/-/kosteloze-download-bag-2.0-extract>. Extract the zip file to zip files for each BAG object type. DO ONLY EXTRACT THE *LIG*, *NUM*, *OPR*, *PND*, *STA*, *VBO*, *WPL* ZIP FILES !
 2. Extract the xml files from the zip files per BAG object type to a local folder, with naming convention: _%SourceDataDir%_/BAG20/_date_/NGR:
-     - The _%SourceDataDir%_ is a [placeholder](https://github.com/ObjectVision/GeoDMS/wiki/Folders-and-Placeholders) for the SourceData folder on your local disk. By default the path: _C:/SourceData_ is used. You can choose another path for your SourceData, but then you have to configure this new path in the [GeoDMS GUI](https://github.com/ObjectVision/GeoDMS/wiki/GeoDMS-GUI), menu option: Tools > Otions > Advanced Tab > SourceDataDir control.
-     - Use for the date placeholder the date of your download with as format: _yyyymmdd_.
-     - The subfoldername _NGR_ stands for: _Nationaal GeoRegister_.
+     - The _%SourceDataDir%_ is a [placeholder](https://github.com/ObjectVision/GeoDMS/wiki/Folders-and-Placeholders) for the SourceData folder on your local disk. By default the path: C:/SourceData is used. You can choose another path for your SourceData, but then you have to configure this new path in the [GeoDMS GUI](https://github.com/ObjectVision/GeoDMS/wiki/GeoDMS-GUI), menu option: Tools > Otions > Advanced Tab > SourceDataDir control.
+     - Use for the _date_ placeholder the date of your download with as format: _yyyymmdd_.
+     - The subfoldername NGR stands for: Nationaal GeoRegister.
 3. Make sure all zip files are extracted (your NGR subfolder need to have more than 3.000 xml files).
 4. Open the BAG20_Xml2FSS.dms file from the [[BAG Toolkit|Home]] scripts (in the cfg subfolder of your chosen project folder) in a text editor, configure the date of your download for the parameter _date_ (_yyyymmdd_) and save your file:
 <pre>
