@@ -36,8 +36,8 @@ The BAG Toolkit is available under [GNU-GPL version 3 license](http://www.gnu.or
 
 ## download
 
-The [BAG](BAG "wikilink") Toolkit scrips can be downloaded [here](https://www.geodms.nl/downloads/BAG/bag_toolkit_v22_20220104.zip).
-Extract the files from the .zip file in your self made [project folder](Folders_and_Placeholders "wikilink") (e.g D:\\prj\\BAG_toolkit)
+The BAG Toolkit scrips can be downloaded [here](https://github.com/ObjectVision/BAG-Tools).
+Activate the green Code tool, use the url to make a GIT clone or just download the code as zip file and unzip this file in a project folder like: D:\prj\BAGTools. 
 
 ## see also
 
