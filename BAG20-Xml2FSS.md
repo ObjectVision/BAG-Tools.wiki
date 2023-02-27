@@ -13,7 +13,7 @@ The data structure used is similar to the BAG, with one major exception. As the 
 
 ## how to use this script
 
-1. Download the .zip from <https://www.kadaster.nl/-/kosteloze-download-bag-2.0-extract>. Extract the zip file to zip files for each BAG object type. DO ONLY EXTRACT THE *LIG*,*NUM*,*OPR*,*PND*,*STA*,*VBO*,*WPL* ZIP FILES !
+1. Download the .zip from <https://www.kadaster.nl/-/kosteloze-download-bag-2.0-extract>. Extract the zip file to zip files for each BAG object type. DO ONLY EXTRACT THE *LIG*, *NUM*, *OPR*, *PND*, *STA*, *VBO*, *WPL* ZIP FILES !
 2. Extract the xml files from the zip files per BAG object type to a local folder, with naming convention: %SourceDataDir%/BAG20/date/NGR:
      - The %SourceDataDir% is a placeholder for the SourceData folder on your local disk. By default the path: C:/SourceData is used. You can choose another path for your SourceData, but then you have to configure this new path in the GeoDMSGUI > Tools > Advanced Tab> SourceDataDir control.
      - Use for the date placeholder the date of your download with as format: yyyymmdd.
