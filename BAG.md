@@ -20,7 +20,7 @@ Een adres is een combinatie van woonplaats, openbare ruimte (straatnaam) en numm
 
 ## versie
 
-De BAG is begonnen met een versie 1.0. Vanaf 2020 wordt gewerkt met de [BAG 2.0](https://www.kadaster.nl/zakelijk/registraties/basisregistraties/bag/bag-2.0-producten/bag-2.0-wat-is-er-veranderd) en versie 1.0 wordt uitgefaseerd. De toolkits die we beschikbaar stellen is voor de 2.0 versie.
+De BAG is begonnen met een versie 1.0. Vanaf 2020 wordt gewerkt met de [BAG 2.0](https://www.kadaster.nl/zakelijk/producten/adressen-en-gebouwen/bag-2.0-extract) en versie 1.0 wordt uitgefaseerd. De toolkits die we beschikbaar stellen is voor de 2.0 versie.
 
 ## uitvoering
 
