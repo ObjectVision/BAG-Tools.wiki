@@ -1,8 +1,6 @@
 # BAG Toolkit
 
-## introduction
-
-[alt=WZWKaartKennemerland\|thumb\|WZWKaartKennemerland](File:WZWKaartKennemerland.png "wikilink")
+[[images/300px-WZWKaartKennemerland.png]]
 
 The [[BAG]] Toolkit is used to model with the BAG.
 
