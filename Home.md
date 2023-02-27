@@ -6,7 +6,7 @@ The [[BAG]] Toolkit is used to model with the BAG. The current version of the to
 
 The BAG is a rich dataset which can be used in many applications, but its exchange format ([xml](https://nl.wikipedia.org/wiki/Extensible_Markup_Language)/[gml](https://nl.wikipedia.org/wiki/Geography_Markup_Language)) is not very convenient for calculations and selections.
 
-With the BAG Toolkit you can make the data available in a suitable format for modelling, calculate snapshots, derive entities/attributes and use the BAG addresses for geocoding.
+With the BAG Toolkit you can make the data available in a suitable format for modelling, calculate snapshots, derive entities/attributes and use the BAG addresses for [geocoding](https://en.wikipedia.org/wiki/Address_geocoding).
 
 The following extra attributes are or can be calculated:
 - residential type (woningtype), see for example [residential type layer in a residential services webmap application](https://kl.wzwkaart.nl/app/map/1?zoom=10&center=104873,488856&layerIds=11003,31000,21002)
