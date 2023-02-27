@@ -15,12 +15,12 @@ The data structure used is similar to the BAG, with one major exception. As the 
 
 1. Download the .zip from <https://www.kadaster.nl/-/kosteloze-download-bag-2.0-extract>. Extract the zip file to zip files for each BAG object type. DO ONLY EXTRACT THE *LIG*, *NUM*, *OPR*, *PND*, *STA*, *VBO*, *WPL* ZIP FILES !
 2. Extract the xml files from the zip files per BAG object type to a local folder, with naming convention: %SourceDataDir%/BAG20/date/NGR:
-     - The %SourceDataDir% is a placeholder for the SourceData folder on your local disk. By default the path: C:/SourceData is used. You can choose another path for your SourceData, but then you have to configure this new path in the GeoDMSGUI > Tools > Advanced Tab> SourceDataDir control.
+     - The %SourceDataDir% is a [placeholder ](https://github.com/ObjectVision/GeoDMS/wiki/Folders-and-Placeholders) for the SourceData folder on your local disk. By default the path: C:/SourceData is used. You can choose another path for your SourceData, but then you have to configure this new path in the GeoDMSGUI > Tools > Advanced Tab> SourceDataDir control.
      - Use for the date placeholder the date of your download with as format: yyyymmdd.
      - The subfoldername NGR stands for: Nationaal GeoRegister.
 3. Make sure all zip files are extracted (your NGR subfolder need to have more than 3.000 xml files).
 4. Open the BAG20_Xml2FSS.dms file from the [BAG Toolkit|Home] scripts (in the cfg subfolder of your chosen project folder) in a text editor, configure the date of your download (see 3) in line 27 for the parameter date (yyyymmdd) and save your file.
-5. Open the BAG20_Xml2FSS.dms in the [GeoDMS](GeoDMS "wikilink") and update the item: _MaakFSSBestanden_, e.g. by double clicking on this item in the TreeView. This can take some time.
+5. Open the BAG20_Xml2FSS.dms in the GeoDMS and update the item: _MaakFSSBestanden_, e.g. by double clicking on this item in the TreeView. This can take some time.
 6. The resulting FSS storages become folders in your %SourceDataDir%/BAG20/date/FSS.new folder. Rename this FSS.new subfolder to FSS.
 
 ## requirements/licensing/download
@@ -32,7 +32,7 @@ The data structure used is similar to the BAG, with one major exception. As the 
 If updating item: MaakFSSBestanden results in an error, check:
 
 1.  if you have unzipped all zip files, your NGR subfolder should contain more than 3.000 xml files.
-2.  if your %SourceDataDir% [placeholder](Folders_and_Placeholders "wikilink") refers to the actual physical path containing the subfolder (BAG20/date/NGR) with the xml files. If this is not the case, configure the path for your %SourceDataDir% in the GeoDMSGUI > Tools >Options > SourceDataDir control.
+2.  if your %SourceDataDir% placeholder refers to the actual physical path containing the subfolder (BAG20/date/NGR) with the xml files. If this is not the case, configure the path for your %SourceDataDir% in the GeoDMSGUI > Tools >Options > SourceDataDir control.
 
 Ignore the error(s) and reload the configuration file.
 
