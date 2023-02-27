@@ -40,5 +40,5 @@ The BAG Toolkit scrips can be downloaded [here](https://github.com/ObjectVision/
 
 ## see also
 
-- Since 2020, the scripts and resulting BAG snapshots in [Geopackage format](https://github.com/ObjectVision/GeoDMS/wiki/Geopackage) are also available via [Geoparaat](http://geoparaat.nl)
+- Since 2020, the scripts and resulting BAG snapshots in [Geopackage format](https://github.com/ObjectVision/GeoDMS/wiki/Geopackage) are also available via [Geoparaat](http://geoparaat.nl).
 - This [configuration example (with data)](https://github.com/ObjectVision/GeoDMS/wiki/BAG-relate-attributes-and-make-grids-example) show how a BAG snapshot can be used to relate attributes (e.g. to calculate the vbo surface or the address range for each pand) or how to make grid maps with the BAG.
