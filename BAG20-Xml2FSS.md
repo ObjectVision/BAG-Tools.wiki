@@ -4,7 +4,7 @@ The download consists of a zip file with more than 3.000 xml files. Xml files ar
 
 Therefore the BAG20_Xml2FSS tool is used to convert these xml files to a [FSS](https://github.com/ObjectVision/GeoDMS/wiki/FSS) storage (GeoDMS native fast primary data format).
 
-## BAG versus FSS data structure
+## FSS data structure
 
 The BAG is a historical database with one or multiple mutations per object. The BAG20 Xml2FSS tool stores this historical information in a
 FSS storage per BAG object type.
@@ -41,4 +41,4 @@ Ignore the error(s) and reload the configuration file.
 The result of this script is a collection of FSS storages (folders) for each BAG object type, which can be used to make snapshots from the BAG.
 
 In the resulting FSS folder also meta information is stored in a file called: _overzicht.txt_. This files describes the number of xml files
-processed and the number of objects for each BAG object type. The information can be used as an indicator to check if all data is used in the fss files.  
+processed and the number of objects for each BAG object type. The information can be used as an indicator to check if all data is used in the FSS files.  
