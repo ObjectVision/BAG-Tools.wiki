@@ -42,4 +42,4 @@ Activate the green Code tool, use the url to make a GIT clone or just download t
 ## see also
 
 - Since 2020, the scripts and resulting BAG snapshots in [Geopackage format](https://github.com/ObjectVision/GeoDMS/wiki/Geopackage) are also available via [geoparaat](http://geoparaat.nl)
--   This [configuration example (with data)](BAG_relate_attributes_and_make_grids_example "wikilink") show how a BAG snapshot can be used to relate attributes (e.g. to calculate the vbo surface or the address range for each pand) or how to make grid maps with the BAG.
+- This [configuration example (with data)](https://github.com/ObjectVision/GeoDMS/wiki/BAG-relate-attributes-and-make-grids-example) show how a BAG snapshot can be used to relate attributes (e.g. to calculate the vbo surface or the address range for each pand) or how to make grid maps with the BAG.
