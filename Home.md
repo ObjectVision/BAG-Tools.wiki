@@ -2,7 +2,7 @@
 
 [[images/300px-WZWKaartKennemerland.png]]
 
-The [[BAG]] Toolkit is used to model with the BAG.
+The [[BAG]] Toolkit is used to model with the BAG. The current version of the toolkit works with the BAG 2.0 format. 
 
 The BAG is a rich dataset which can be used in many applications, but its exchange format ([xml](https://nl.wikipedia.org/wiki/Extensible_Markup_Language)/[gml](https://nl.wikipedia.org/wiki/Geography_Markup_Language)) is not very convenient for calculations and selections.
 
