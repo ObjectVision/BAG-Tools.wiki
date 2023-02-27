@@ -18,7 +18,7 @@ The snapshot process also generates an address table, with [RD-coordinates](http
 
 The BAG Toolkit consists of three tools:
 
-1. [[BAG20_Xml2FSS]] -> To make the BAG available in a format suitable for modelling.
+1. [[BAG20 Xml2FSS]] -> To make the BAG available in a format suitable for modelling.
 2.  [BAG20_MakeSnapshot](BAG20_MakeSnapshot "wikilink") -> To make a
     snapshot of the
     [BAG](Basis_Registratie_Adressen_en_Gebouwen,_BAG "wikilink") at a
