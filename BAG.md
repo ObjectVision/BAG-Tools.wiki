@@ -34,7 +34,7 @@ Wij stellen graag onze [BAG Toolkit](Home) beschikbaar, bijvoorbeeld om snapshot
 
 ## voorbeelden
 
-- We hebben een [voorbeeld configuratie](BAG_relate_attributes_and_make_grids_example "wikilink") beschikbaar, inclusie data, waarmee relaties gemaakt worden tussen BAG objecten (denk aan de vbo oppervlakte per pand) en waarmee grid kaarten gemaakt kunnen worden.
+- Een [voorbeeld configuratie](https://github.com/ObjectVision/GeoDMS/wiki/BAG-relate-attributes-and-make-grids-example) is beschikbaar, inclusief data, waarmee relaties gemaakt worden tussen BAG objecten (denk aan de vbo oppervlakte per pand) en waarmee grid kaarten gemaakt kunnen worden.
 - Met behulp van [OSM](wikipedia:OpenStreetMap "wikilink") en de BAG zijn de afstanden berekend over de weg van ieder pand uit de BAG naar de dichtsbijzijnde basisschool. De resultaten zijn beschikbaar gesteld aan [EduGIS](http://www.edugis.nl).
 - Met behulp van [OSM](wikipedia:OpenStreetMap "wikilink") en de BAG is een reisweerstandentabel berekend op pc4 niveau, die o.a. gebruikt is voor het [VPRO programma Nederland van Boven](https://www.vpro.nl/programmas/nederland-van-boven.html#/mobility/0:63/0:255:0/0:255:0/@8/52.198/6.168?mode=auto&zip=1082).
 
