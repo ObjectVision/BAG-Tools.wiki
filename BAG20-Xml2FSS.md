@@ -19,7 +19,7 @@ The data structure used is similar to the BAG, with one major exception. As the 
      - Use for the date placeholder the date of your download with as format: _yyyymmdd_.
      - The subfoldername _NGR_ stands for: _Nationaal GeoRegister_.
 3. Make sure all zip files are extracted (your NGR subfolder need to have more than 3.000 xml files).
-4. Open the BAG20_Xml2FSS.dms file from the [[BAG Toolkit|Home]] scripts (in the cfg subfolder of your chosen project folder) in a text editor, configure the date of your download the parameter _date_ (_yyyymmdd_) and save your file:
+4. Open the BAG20_Xml2FSS.dms file from the [[BAG Toolkit|Home]] scripts (in the cfg subfolder of your chosen project folder) in a text editor, configure the date of your download for the parameter _date_ (_yyyymmdd_) and save your file:
 <pre>
 // te configureren
 parameter&lt;string&gt; date     := '20230113';
