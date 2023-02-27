@@ -9,7 +9,7 @@ The BAG is a rich dataset which can be used in many applications, but its exchan
 With the BAG Toolkit you can make the data available in a suitable format for modelling, calculate snapshots, derive entities/attributes and use the BAG addresses for geocoding.
 
 The following extra attributes are or can be calculated:
-- residential type (woningtype), see for example [Woningtype layer in a ResidentialServices webmap](https://kl.wzwkaart.nl/app/map/1?zoom=10&center=104873,488856&layerIds=11003,31000,21002)
+- residential type (woningtype), see for example [residential type layer in a residential services webmap application](https://kl.wzwkaart.nl/app/map/1?zoom=10&center=104873,488856&layerIds=11003,31000,21002)
 - altitude
 
 The snapshot process also generates an address table, with [RD-coordinates](https://nl.wikipedia.org/wiki/Rijksdriehoeksco%C3%B6rdinaten).
@@ -18,9 +18,7 @@ The snapshot process also generates an address table, with [RD-coordinates](http
 
 The BAG Toolkit consists of three tools:
 
-1.  [BAG20_Xml2FSS](BAG20_Xml2FSS "wikilink") -> To make the
-    [BAG](Basis_Registratie_Adressen_en_Gebouwen,_BAG "wikilink")
-    available in a format suitable for modelling.
+1. [[BAG20_Xml2FSS]] -> To make the BAG available in a format suitable for modelling.
 2.  [BAG20_MakeSnapshot](BAG20_MakeSnapshot "wikilink") -> To make a
     snapshot of the
     [BAG](Basis_Registratie_Adressen_en_Gebouwen,_BAG "wikilink") at a
