@@ -25,14 +25,14 @@ The data structure used is similar to the BAG, with one major exception. As the 
 
 ## requirements/licensing/download
 
-- See [BAG Toolkit|Home]]
+- See [[BAG Toolkit|Home]]
 
 ## troubleshooting
 
 If updating item: MaakFSSBestanden results in an error, check:
 
-1.  if you have unzipped all zip files, your NGR subfolder should contain more than 3.000 xml files.
-2.  if your %SourceDataDir% placeholder refers to the actual physical path containing the subfolder (BAG20/date/NGR) with the xml files. If this is not the case, configure the path for your %SourceDataDir% in the GeoDMS GUI: menu option: Tools > Otions > Advanced Tab > SourceDataDir control.
+1. if you have unzipped all zip files, your NGR subfolder should contain more than 3.000 xml files.
+2. if your %SourceDataDir% placeholder refers to the actual physical path containing the subfolder (BAG20/date/NGR) with the xml files. If this is not the case, configure the path for your %SourceDataDir% in the GeoDMS GUI: menu option: Tools > Otions > Advanced Tab > SourceDataDir control.
 
 Ignore the error(s) and reload the configuration file.
 
@@ -41,4 +41,4 @@ Ignore the error(s) and reload the configuration file.
 The result of this script is a collection of FSS storages (folders) for each BAG object type, which can be used to make snapshots from the BAG.
 
 In the resulting FSS folder also meta information is stored in a file called: _overzicht.txt_. This files describes the number of xml files
-processed and the number of objects for each [BAG](Basis_Registratie_Adressen_en_Gebouwen,_BAG "wikilink") object type. The information can be used as an indicator to check if all data is used in the fss files.  
+processed and the number of objects for each BAG object type. The information can be used as an indicator to check if all data is used in the fss files.  
