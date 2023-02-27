@@ -19,36 +19,20 @@ The snapshot process also generates an address table, with [RD-coordinates](http
 The BAG Toolkit consists of three tools:
 
 1. [[BAG20 Xml2FSS]] -> To make the BAG available in a format suitable for modelling.
-2.  [BAG20_MakeSnapshot](BAG20_MakeSnapshot "wikilink") -> To make a
-    snapshot of the
-    [BAG](Basis_Registratie_Adressen_en_Gebouwen,_BAG "wikilink") at a
-    specific date and optional for a geographic extent/state selection
-    and calculate (optional) derived entities and attributes.
-3.  [GeoCode](GeoCode "wikilink") -> To geocode addresses with meta
-    information on how the results are derived. This tool we developed
-    with the [Spinlab department of the VU](https://spinlab.vu.nl/).
+2. [[BAG20 MakeSnapshot]] -> To make a snapshot of the BAG at a specific date and optional for a geographic extent/state selection and calculate (optional) derived entities and attributes.
+3. [[GeoCode]] -> To geocode addresses with meta information on how the results are derived. This tool we developed with the [Spinlab department of the VU](https://spinlab.vu.nl/).
 
 ## requirements
 
--   [GeoDMS](GeoDMS "wikilink") version
-    [7.326](GeoDms_Setups "wikilink") or later
--   Internal ram: 16 GB or more (as the
-    [BAG](Basis_Registratie_Adressen_en_Gebouwen,_BAG "wikilink") is a
-    very large dataset)
--   Hard disk space: 40 GB or more
--   Access rights to your LocalDataDir (C:\\LocalData) and SourceDataDir
-    (default C:\\SourceData). If not adjust these
-    [placeholders](Folders_and_Placeholders "wikilink") with the
-    [GeoDMS GUI](GeoDMS_GUI "wikilink") > Tools > Options.
--   For height information in snapshot, download the
-    [PHN](https://www.geodms.nl/downloads/PHN/PHN_20210101.fss.zip) and
-    unzip it in your %SourceDataDir%/PHN folder, see also [Folders and
-    Placeholders](Folders_and_Placeholders "wikilink")
+- [GeoDMS version 8.6.0](https://github.com/ObjectVision/GeoDMS/releases) or later
+- Internal ram: 16 GB or more (as the BAG is a large dataset)
+- Hard disk space: 40 GB or more
+- Access rights to your LocalDataDir (C:\LocalData) and SourceDataDir (default C:\SourceData). If not adjust these [placeholders](Folders_and_Placeholders "wikilink") with the [GeoDMS GUI](GeoDMS_GUI "wikilink") > Tools > Options.
+- For height information in snapshot, download the [PHN](https://www.geodms.nl/downloads/PHN/PHN_20210101.fss.zip) and unzip it in your %SourceDataDir%/PHN folder, see also [Folders and Placeholders](Folders_and_Placeholders "wikilink")
 
 ## license
 
-The BAG Toolkit is available under [GNU-GPL version 3
-license](http://www.gnu.org/licenses/gpl-3.0.html)
+The BAG Toolkit is available under [GNU-GPL version 3 license](http://www.gnu.org/licenses/gpl-3.0.html)
 
 ## download
 
@@ -59,12 +43,5 @@ folder](Folders_and_Placeholders "wikilink") (e.g D:\\prj\\BAG_toolkit)
 
 ## see also
 
--   Since 2020, the scripts and resulting
-    [BAG](Basis_Registratie_Adressen_en_Gebouwen,_BAG "wikilink")
-    snapshots in [geopackage format](wikipedia:GeoPackage "wikilink")
-    are also available via [geoparaat](http://geoparaat.nl)
--   This [configuration example (with
-    data)](BAG_relate_attributes_and_make_grids_example "wikilink")
-    show how a BAG snapshot can be used to relate attributes (e.g. to
-    calculate the vbo surface or the address range for each pand) or how
-    to make grid maps with the [BAG](BAG "wikilink").
+- Since 2020, the scripts and resulting BAG snapshots in [Geopackage format](https://github.com/ObjectVision/GeoDMS/wiki/Geopackage) are also available via [geoparaat](http://geoparaat.nl)
+-   This [configuration example (with data)](BAG_relate_attributes_and_make_grids_example "wikilink") show how a BAG snapshot can be used to relate attributes (e.g. to calculate the vbo surface or the address range for each pand) or how to make grid maps with the BAG.
