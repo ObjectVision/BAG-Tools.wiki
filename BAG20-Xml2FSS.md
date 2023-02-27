@@ -37,7 +37,7 @@ parameter&lt;string&gt; date     := '20230113';
 If updating item: MaakFSSBestanden results in an error, check:
 
 1. if you have unzipped all zip files, your NGR subfolder should contain more than 3.000 xml files.
-2. if your _%SourceDataDir%_ placeholder refers to the actual physical path containing the subfolder (BAG20/_date_/NGR) with the xml files. If this is not the case, configure the path for your %SourceDataDir% in the GeoDMS GUI: menu option: Tools > Otions > Advanced Tab > SourceDataDir control.
+2. if your _%SourceDataDir%_ placeholder refers to the actual physical path containing the subfolder (BAG20/_date_/NGR) with the xml files. If this is not the case, configure the path for your _%SourceDataDir%_ in the GeoDMS GUI: menu option: Tools > Otions > Advanced Tab > SourceDataDir control.
 
 Ignore the error(s) and reload the configuration file.
 
