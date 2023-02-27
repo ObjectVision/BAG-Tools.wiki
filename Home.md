@@ -27,7 +27,7 @@ The BAG Toolkit consists of three tools:
 - [GeoDMS version 8.6.0](https://github.com/ObjectVision/GeoDMS/releases) or later
 - Internal ram: 16 GB or more (as the BAG is a large dataset)
 - Hard disk space: 40 GB or more
-- Access rights to your LocalDataDir (C:\LocalData) and SourceDataDir (default C:\SourceData). If not adjust these [placeholders](Folders_and_Placeholders "wikilink") with the [GeoDMS GUI](GeoDMS_GUI "wikilink") > Tools > Options.
+- Access rights to your LocalDataDir (C:\LocalData) and SourceDataDir (default C:\SourceData). If not adjust these [placeholders](https://github.com/ObjectVision/GeoDMS/wiki/Folders-and-Placeholders) with the [GeoDMS GUI](https://github.com/ObjectVision/GeoDMS/wiki/GeoDMS-GUI): menu option > Tools > Options > Advanced tab.
 - For height information in snapshot, download the [PHN](https://www.geodms.nl/downloads/PHN/PHN_20210101.fss.zip) and unzip it in your %SourceDataDir%/PHN folder, see also [Folders and Placeholders](Folders_and_Placeholders "wikilink")
 
 ## license
