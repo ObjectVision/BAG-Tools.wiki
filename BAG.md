@@ -40,6 +40,6 @@ Wij stellen graag onze [BAG Toolkit](Home) beschikbaar, bijvoorbeeld om snapshot
 
 ## verwijzingen
 
-- [BAG IenM](http://www.basisregistratiesienm.nl/basisregistraties/adressen-en-gebouwen)
-- [Kadaster over BAG](https://zakelijk.kadaster.nl/bag)
+- [Basisregistratie BAG](https://www.digitaleoverheid.nl/overzicht-van-alle-onderwerpen/stelsel-van-basisregistraties/10-basisregistraties/bag)
+- [Kadaster over BAG](https://bag.basisregistraties.overheid.nl)
 - [De BAG in 5 minuten](https://www.youtube.com/watch?v=m_YmHUqAROo)
