@@ -4,7 +4,7 @@
 
 [alt=WZWKaartKennemerland\|thumb\|WZWKaartKennemerland](File:WZWKaartKennemerland.png "wikilink")
 
-The [BAG](Basis_Registratie_Adressen_en_Gebouwen,_BAG "wikilink") Toolkit is used to model with the [BAG](Basis_Registratie_Adressen_en_Gebouwen,_BAG "wikilink"). The BAG Toolkit 2.2 version is developed to process the BAG 2.0 (for the [BAG](BAG "wikilink") 1 you can still use the [BAG Toolkit 1.1](BAG_Toolkit_1.1 "wikilink")).
+The [[BAG]] Toolkit is used to model with the BAG.
 
 The [BAG](Basis_Registratie_Adressen_en_Gebouwen,_BAG "wikilink") is a
 rich dataset which can be used in many applications, but its exchange
