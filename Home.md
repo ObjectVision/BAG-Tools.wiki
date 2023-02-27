@@ -27,17 +27,16 @@ The BAG Toolkit consists of three tools:
 - [GeoDMS version 8.6.0](https://github.com/ObjectVision/GeoDMS/releases) or later
 - Internal ram: 16 GB or more (as the BAG is a large dataset)
 - Hard disk space: 40 GB or more
-- Access rights to your LocalDataDir (C:\LocalData) and SourceDataDir (default C:\SourceData). If not adjust these [placeholders](https://github.com/ObjectVision/GeoDMS/wiki/Folders-and-Placeholders) with the [GeoDMS GUI](https://github.com/ObjectVision/GeoDMS/wiki/GeoDMS-GUI): menu option > Tools > Options > Advanced tab.
+- Access rights to your LocalDataDir (default: C:\LocalData) and SourceDataDir (default: C:\SourceData). If not adjust these [placeholders](https://github.com/ObjectVision/GeoDMS/wiki/Folders-and-Placeholders) with the [GeoDMS GUI](https://github.com/ObjectVision/GeoDMS/wiki/GeoDMS-GUI): menu option > Tools > Options > Advanced tab.
 - For height information in snapshot, download the [PHN](https://www.geodms.nl/downloads/PHN/PHN_20210101.fss.zip) and unzip it in your _%SourceDataDir%_/PHN folder.
 
 ## license
 
-The BAG Toolkit is available under [GNU-GPL version 3 license](http://www.gnu.org/licenses/gpl-3.0.html)
+The BAG Toolkit is available under [GNU-GPL version 3 license](http://www.gnu.org/licenses/gpl-3.0.html).
 
 ## download
 
-The BAG Toolkit scrips can be downloaded [here](https://github.com/ObjectVision/BAG-Tools).
-Activate the green Code tool, use the url to make a GIT clone or just download the code as zip file and unzip this file in a project folder like: D:\prj\BAGTools. 
+The BAG Toolkit scrips can be downloaded [here](https://github.com/ObjectVision/BAG-Tools). Activate the green Code tool, use the url to make a GIT clone or just download the code as zip file and unzip this file in a project folder like: D:\prj\BAGTools. 
 
 ## see also
 
