@@ -26,7 +26,7 @@ parameter&lt;string&gt; date     := '20230113';
 //
 </pre>
 5. Open the BAG20_Xml2FSS.dms in the GeoDMS and update the item: _MaakFSSBestanden_, e.g. by double clicking on this item in the TreeView. This can take some time.
-6. The resulting FSS storages become folders in your %SourceDataDir%/BAG20/date/FSS.new folder. Rename this FSS.new subfolder to FSS.
+6. The resulting FSS storages become folders in your _%SourceDataDir%/BAG20/date/FSS.new_ folder. Rename this FSS.new subfolder to FSS.
 
 ## requirements/licensing/download
 
@@ -37,7 +37,7 @@ parameter&lt;string&gt; date     := '20230113';
 If updating item: MaakFSSBestanden results in an error, check:
 
 1. if you have unzipped all zip files, your NGR subfolder should contain more than 3.000 xml files.
-2. if your %SourceDataDir% placeholder refers to the actual physical path containing the subfolder (BAG20/date/NGR) with the xml files. If this is not the case, configure the path for your %SourceDataDir% in the GeoDMS GUI: menu option: Tools > Otions > Advanced Tab > SourceDataDir control.
+2. if your _%SourceDataDir%_ placeholder refers to the actual physical path containing the subfolder (BAG20/_date_/NGR) with the xml files. If this is not the case, configure the path for your %SourceDataDir% in the GeoDMS GUI: menu option: Tools > Otions > Advanced Tab > SourceDataDir control.
 
 Ignore the error(s) and reload the configuration file.
 
