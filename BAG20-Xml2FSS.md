@@ -2,7 +2,7 @@ The [[BAG]] 2.0 can be downloaded (monthly update) from the [Kadaster BAG 2.0 do
 
 The download consists of a zip file with more than 3.000 xml files. Xml files are used as exchange formats but less suitable for processing.
 
-Therefore the BAG20_Xml2FSS tool is used to convert these xml files to a [FSS](https://github.com/ObjectVision/GeoDMS/wiki/FSS) storage, GeoDMS native fast format.
+Therefore the BAG20_Xml2FSS tool is used to convert these xml files to a [FSS](https://github.com/ObjectVision/GeoDMS/wiki/FSS) storage (GeoDMS native fast primary data format).
 
 ## BAG versus FSS data structure
 
