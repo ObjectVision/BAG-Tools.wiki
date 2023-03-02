@@ -1,0 +1,1 @@
+ Based on the geometry of neighboring _panden_ and the number of related residential verblijfsobjecten, a type is derived, called the woonpand_type. 
