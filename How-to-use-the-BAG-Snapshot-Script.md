@@ -72,8 +72,18 @@ Other filters can be added.
 
 Information on the height of panden can be added to the snapshot. Configure the fourth argument to _True_ if height information is desired and to _False_ if not so.
 
-The height information is derived from the PHN (Pand Hoogtes Nederland) database, which is derived from the AHN. 
-See [requirements for PHN](https://github.com/ObjectVision/BAG-Tools/wiki#requirements). 
+The height information is derived from the PHN (Pand Hoogtes Nederland) database, which is derived from the AHN.
+
+See [requirements for PHN](https://github.com/ObjectVision/BAG-Tools/wiki#requirements) before making a snapshot with height information. 
+
+### Format (sixth parameter)
+
+The sixth parameter indicates the format of the resulting snapshot. The current version of this scripts supports two options:
+1. FSS: generates all resulting data as a set of FSS folders. This is advised if the resulting data is used in other GeoDMS projects.
+2. GPKG: generates one GeoPackage file with tables for all BAG objecttypes, including code tables to limit the data size and make selections easier. The 
+GPKG is advised if the resulting snapshot also is used in other software, like QGIS. 
+
+Configure the format parameter to _FSS_ or _GPKG_.  
 
 ## Generating a snapshot
 
