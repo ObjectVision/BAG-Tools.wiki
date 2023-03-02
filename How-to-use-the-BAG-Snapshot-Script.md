@@ -50,7 +50,7 @@ The BAG contains (meta) information on the states of objects. Selections can be 
 If the third parameter is configured as _False_, the snapshot is generated for all states of all objects. To configure a snapshot
  with state selections, set this third parameter to _True_.
 
-The states selections can be configured in with the data items: */typeringen/status/_objecttype_/selected*. 
+The states selections can be configured in with the data items: **typeringen/status/_objecttype_/selected**, e.g. _typeringen/status/pand/selected_ to select the states for panden.  
 The default selection states are derived from the Vesta project (October 2018).
 
 ### Filter expected data errors (fourth parameter)
