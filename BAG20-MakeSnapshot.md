@@ -1,4 +1,4 @@
-After processing the [[BAG]] data to [FSS](https://github.com/ObjectVision/GeoDMS/wiki/FSS) format with the [[BAG20 Xml2FSS]], you can start making snapshots. 
+After processing the [[BAG (Dutch)|BAG]] data to [FSS](https://github.com/ObjectVision/GeoDMS/wiki/FSS) format with the [[BAG20 Xml2FSS]], you can start making snapshots. 
 
 The BAG20 Xml2FSS is part of the [[BAG Toolkit|Home]]
 
