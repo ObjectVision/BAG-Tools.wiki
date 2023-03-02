@@ -1,4 +1,6 @@
-After processing the [[BAG]] data to [FSS](https://github.com/ObjectVision/GeoDMS/wiki/FSS) format with the [[BAG20 Xml2FSS]], you can start making snapshots. The BAG20 Xml2FSS is part of the [[BAG Toolkit|Home]]
+After processing the [[BAG]] data to [FSS](https://github.com/ObjectVision/GeoDMS/wiki/FSS) format with the [[BAG20 Xml2FSS]], you can start making snapshots. 
+
+The BAG20 Xml2FSS is part of the [[BAG Toolkit|Home]]
 
 A snapshot is defined as a **state of the BAG at a specific date**, in which the identifiers of each BAG object can be used as primary keys.
 
