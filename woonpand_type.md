@@ -1,6 +1,6 @@
 Based on the geometry of neighboring _panden_ and the number of related residential verblijfsobjecten, a type is derived, called the woonpand_type. 
 
-An example can be viewed at a [residential web mapping application](https://kl.wzwkaart.nl/app/map/1?zoom=10&center=104873,488856&layerIds=11003,31000,21002)
+An example can be viewed at a [residential web mapping application](https://kl.wzwkaart.nl/app/map/1?zoom=10&center=104873,488856&layerIds=11003,31000,21002).
 
 ## types
 
@@ -19,4 +19,3 @@ A selection of buildings has been made that contain at least one accommodation o
 The calculation of the housing type (woonpand type) is based on:
 - the geometry of the panden and how they border to other panden
 - the number of verblijfsobjecten in the panden.
-
