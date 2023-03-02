@@ -50,29 +50,21 @@ The BAG contains (meta) information on the states of objects. Selections can be 
 If the third parameter is configured as _False_, the snapshot is generated for all states of all objects. To configure a snapshot
  with state selections, set this third parameter to _True_.
 
-The states selections can be viewed and or adapted with the data items: **typeringen/status/_objecttype_/selected**, e.g. _typeringen/status/pand/selected_ to select the states for panden.  
+The states selections can be viewed and or adapted with the data items: **typeringen/status/_objecttype_/selected**, e.g. _typeringen/status/pand/selected_ to select the states for panden.
+
 The default selection states are derived from the Vesta project (October 2018).
 
 ### Filter expected data errors (fourth parameter)
 
-Although the quality of the [BAG](BAG "wikilink") increases, still data
-errors do occur. In the snapshot you can choose to filter out these
-probable data errors.
+Although the quality of the BAG increases, still data errors do occur. In the snapshot you can choose to filter out 'strange values', probable data errors. This is advised in most cases, unless you want to use the snapshot for solving data errors in the BAG.
 
-If you want to use the snapshot for solving data errors in the BAG, this
-is not advised. In most other cases it is advised.
-
-Configure this parameter to True to filter the probable data errors and
-False to keep the probable errors in the snapshot.
+Configure this parameter to _True_ to filter the probable data errors and _False_ to keep the probable errors in the snapshot.
 
 The current version of the filtering, filters on tree aspects:
 
-1.  the area of panden should be smaller than 10.0000.000 square meters,
-    such large panden are unlikely and cause problems in deriving the
-    woonpand_type attribute
-2.  the length and width of the panden should be smaller than 5000
-    meters, such panden are also unlikely
-3.  the centroid of the panden should be located in the Netherlands
+1. The area of panden should be smaller than 10.0000.000 square meters, such large panden are unlikely and cause problems in deriving the woonpand_type attribute.
+2. The length and width of the panden should be smaller than 5000 meters, such panden are also unlikely.
+3. The centroid of the panden should be located in the Netherlands.
 
 Other filters can be added.
 
