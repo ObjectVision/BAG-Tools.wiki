@@ -95,7 +95,7 @@ After selection a snapshot example or configuring your own, open this container 
 To generate the snapshot double click one of the following items :
 
 - _MaakVolledigeSnapshot_: generates a full snapshot with all objecttypes from the BAG in the configured format (FSS, GPKG).
-- _MaakAlleenAdressenTabel_: generates only the addresses table (used for [[geocoding]]) (FSS format only).
+- _MaakAlleenFSSAdressenTabel_: generates only the addresses table (used for [[geocoding]]) (FSS format only).
 
 Especially the MaakVolledigeSnapshot option can take some time.
 
