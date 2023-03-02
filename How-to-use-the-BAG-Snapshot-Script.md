@@ -12,8 +12,8 @@ parameter&lt;string&gt; Snapshot_Date_Input := '20230101';
 //</pre>
 
 Adapt the **BAG_Date** to the date for the downloaded BAG source, also configured as date in the [[BAG20 Xml2FSS]] script.
-The source FSS files for making the snapshot will now be read from the FSSDir, configured as <I>'%SourceDataDir%/BAG20/' + BAG_Date + '/fss'</I>;
-If the results of [[BAG20 Xml2FSS]] are saved in another file, adjust also the FSS Dir.
+The source FSS files for making the snapshot will now be read from the FSSDir, configured as:  <I>'%SourceDataDir%/BAG20/' + BAG_Date + '/fss'</I>;
+If the results of [[BAG20 Xml2FSS]] are saved in another folder, adjust also the FSS Dir.
 
 The **Snapshot_Date_Input** defines for which date the snapshot is made. Always chose a date before the BAG_Date.
 
