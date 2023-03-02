@@ -38,7 +38,7 @@ attributes are added for each pand in the snapshot:
 
 ## requirements/licensing/download
 
-- See [[BAG Toolkit]]
+- See [[BAG Toolkit|Home]]
 
 ## troubleshooting
 
