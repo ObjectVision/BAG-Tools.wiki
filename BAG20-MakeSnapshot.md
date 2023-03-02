@@ -2,7 +2,7 @@ After processing the [[BAG]] data to [[FSS]] format with the [[BAG20 Xml2FSS]], 
 
 A snapshot is defined as a state of the BAG at a specific date, in which the identifiers of each BAG object can be used as primary keys.
 
-Snapshots can also made for 
+Snapshots can also made for: 
 - the whole of the Netherlands, or a specific geographic extent
 - all or a selection of states per BAG object type.
 - with or without 'stange values' (probably data errors)
