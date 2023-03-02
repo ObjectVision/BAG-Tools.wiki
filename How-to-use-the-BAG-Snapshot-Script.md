@@ -30,6 +30,7 @@ To configure a geographic selection, set this second to _True_.
 
 <details><summary> A geographic selection can be configured in two ways:</summary>
 
+
 - Defining a rectangle by configuring (all vbo's and related objects within the rectangle will be selected):
 
 The _x_min_, _x_max_, _y_min _and _y_max_ parameters for the requested extent in the container: geo_selectie/pointset the label [parameter](parameter "wikilink") in
