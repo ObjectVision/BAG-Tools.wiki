@@ -101,6 +101,6 @@ Especially the MaakVolledigeSnapshot option can take some time.
 
 ## Resulting snapshot
 The resulting snapshot becomes a folder in your _%SourceDataDir%_/BAG/snapshots.ext/_optional_geo_selection_name_/_date_.new folder.
-This can contain a set of FSS files or the GPKG file.
+This can contain a set of FSS folders (with .dmsdata files) or the GPKG file.
 
 We advice to rename the resulting folder to a _%SourceDataDir%_/BAG20/snapshots.ext/_optional_geo_selection_name_/_date_ folder 
