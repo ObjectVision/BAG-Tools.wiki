@@ -4,7 +4,7 @@ An example can be viewed at a [residential web mapping application](https://kl.w
 
 ## types
 
-The resulting housing types are:
+The resulting housing types (woonpand types) are:
 
 - **detached**: building with one residential object with a residential function and no adjacent buildings with a residential function.
 - **semi-detached house**: building with one accommodation object with a residential function and one adjoining building with a residential function, which only adjoins 1 building with a residential function.
@@ -16,7 +16,7 @@ A selection of buildings has been made that contain at least one accommodation o
 
 ## calculation method
 
-The calculation of the housing type is based on:
+The calculation of the housing type (woonpand type) is based on:
 - the geometry of the panden and how they border to other panden
 - the number of verblijfsobjecten in the panden.
 
