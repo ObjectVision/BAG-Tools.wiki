@@ -24,7 +24,9 @@ The other parameters define the snapshot options, described in the next paragrap
 
 ## snapshot options configuration
 
-### Geographic selection (second parameter)
+The following options need to be configured for a snapshot.
+
+### geographic selection (second parameter)
 
 If the second parameter is configured to _False_, the snapshot is generated for the whole of the Netherlands. 
 
@@ -45,7 +47,7 @@ These parameters now describe the selection rectangle to be used.
 In both cases we advice to configure the _Label_ parameter to a clear name of your selected area. This label will become a subfolder in the resulting snapshot folder 
 </details>
 
-### Status selection (third parameter)
+### status selection (third parameter)
 
 The BAG contains (meta) information on the states of objects. Selections can be made on the states, for instance to exclude buildings still under construction.
 
@@ -56,7 +58,7 @@ The states selections can be viewed and or adapted with the data items: **typeri
 
 The default selection states are derived from the Vesta project (October 2018).
 
-### Filter expected data errors (fourth parameter)
+### filter expected data errors (fourth parameter)
 
 Although the quality of the BAG increases, still data errors do occur. In the snapshot you can choose to filter out 'strange values', probable data errors. This is advised in most cases, unless you want to use the snapshot for solving data errors in the BAG.
 
@@ -70,7 +72,7 @@ The current version of the filtering, filters on tree aspects:
 
 Other filters can be added.
 
-### Height information (fifth parameter)
+### height information (fifth parameter)
 
 Information on the height of panden can be added to the snapshot. Configure the fourth argument to _True_ if height information is desired and to _False_ if not so.
 
@@ -78,7 +80,7 @@ The height information is derived from the PHN (Pand Hoogtes Nederland) database
 
 See [requirements for PHN](https://github.com/ObjectVision/BAG-Tools/wiki#requirements) before making a snapshot with height information. 
 
-### Format (sixth parameter)
+### format (sixth parameter)
 
 The sixth parameter indicates the format of the resulting snapshot. The current version of this scripts supports two options:
 1. FSS: generates all resulting data as a set of FSS folders. This is advised if the resulting data is used in other GeoDMS projects.
@@ -87,7 +89,7 @@ GPKG is advised if the resulting snapshot also is used in other software, like Q
 
 Configure the format parameter to _FSS_ or _GPKG_.  
 
-## Generating a snapshot
+## generating a snapshot
 
 As mentioned, the _snapshots_ folder contains a set of examples for generating a snapshot. 
 Select one of these options, adapt it if necessary or make a copy with your requested options and give it a unique name. 
@@ -101,7 +103,7 @@ To generate the snapshot double click one of the following items :
 
 Especially the MaakVolledigeSnapshot option can take some time.
 
-## Resulting snapshot
+## result
 The resulting snapshot becomes a folder in your _%SourceDataDir%_/BAG/snapshots.ext/_optional_geo_selection_name_/_date_.new folder.
 This can contain a set of FSS folders (with .dmsdata files) or the GPKG file.
 
