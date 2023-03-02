@@ -1,10 +1,10 @@
 This page describes how to use the BAG20_MakeSnaphot.dms script to make a [[BAG20 MakeSnapshot]].
 
-## steps
+## date configuration
 
-1. Make sure your _%SourceDataDir%_/BAG/_date_/FSS folder contains FSS folders for each BAG object type, resulting from [[BAG20 Xml2FSS]].
+Make sure your _%SourceDataDir%_/BAG/_date_/FSS folder contains FSS folders for each BAG object type, resulting from [[BAG20 Xml2FSS]].
 
-2. Configure the code lines (in the top of the BAG20_MakeSnapshot.dms scriptfile):
+Then configure the code lines (in the top of the BAG20_MakeSnapshot.dms scriptfile):
 
 <pre>// te configureren
 parameter&lt;string&gt; BAG_Date            := '20230113';
@@ -18,7 +18,7 @@ The **Snapshot_Date_Input** defines for which date the snapshot is made. Always 
 
 For both parameters use the _yyyymmdd_ format. In this example the BAG data was downloaded at the 13th of January 2023 from which a snapshot is made for the 1th of January 2023. 
 
-After opening the BAG20_MakeSnaphot.dms script in the GeoDMS GUI, the snapshots folder contains a set of examples for generating a snapshot, with different options. A template _MakeSnapshot_ is configured for each example with as first parameter always the date for which the snapshot is made.  
+After opening the BAG20_MakeSnaphot.dms script in the GeoDMS GUI, the _snapshots_ folder contains a set of examples for generating a snapshot, with different options. A template _MakeSnapshot_ is configured for each example with as first parameter always the date for which the snapshot is made.  
 
 The other parameters define the snapshot options, described in the next paragraphs.
 
@@ -87,26 +87,20 @@ Configure the format parameter to _FSS_ or _GPKG_.
 
 ## Generating a snapshot
 
-Choose a snapshot option (e.g.
-snapshot_date_geo_selectie_status_selectie_alle_attributen) from one of
-the 6 examples (or configure your own option with your selection of
-[parameters](parameter "wikilink")).
+As mentioned, the _snapshots_ folder contains a set of examples for generating a snapshot. 
+Select one of these options, adapt it if necessary or make a copy with your requested options and give it a unique name. 
 
-4\. Open this [container](container "wikilink") and double click on the
-item:
+After selection a snapshot example or configuring your own, open this container in the GeoDMS GUI, e.g. the item: _snapshots/nl_status_sel_with_strangevalues_no_height_fss_ 
 
--   MaakVolledigeSnapshot: for a full snapshot
--   MaakAlleenAdressenTabel; for only the adressen tabel (used for
-    [geocoding](GeoCode "wikilink"))
+To generate the snapshot double click one of the following items :
+
+- MaakVolledigeSnapshot: generates a full snapshot with all objecttypes from the BAG in the configured format (FSS, GPKG).
+- MaakAlleenAdressenTabel: generates only the addresses table (used for [[geocoding]]) (FSS format only).
 
 Especially the MaakVolledigeSnapshot option can take some time.
 
-5\. The resulting snapshot becomes a folder in your
-%SourceDataDir%/BAG/snapshots.ext/optional_geo_selection_name/date.new
-folder.
+## Resulting snapshot
+The resulting snapshot becomes a folder in your _%SourceDataDir%_/BAG/snapshots.ext/_optional_geo_selection_name_/_date_.new folder.
+This can contain a set of FSS files or the GPKG file.
 
-Rename this to a
-%SourceDataDir%/BAG20/snapshots.ext/optional_geo_selection_name/date
-folder (or
-%SourceDataDir%/BAG/snapshots.ext/optional_geo_selection_name/date
-folder for [BAG](BAG "wikilink") 1.0)
+We advice to rename the resulting folder to a _%SourceDataDir%_/BAG20/snapshots.ext/_optional_geo_selection_name_/_date_ folder 
