@@ -36,7 +36,7 @@ The BAG Toolkit is available under [GNU-GPL version 3 license](http://www.gnu.or
 
 ## download
 
-The BAG Toolkit scrips can be downloaded [here](https://github.com/ObjectVision/BAG-Tools). Activate the green Code tool, use the url to make a GIT clone or just download the code as zip file and unzip this file in a project folder like: D:\prj\BAGTools. 
+The BAG Toolkit scrips can be downloaded [here](https://github.com/ObjectVision/BAG-Tools). Activate the green Code tool, use the url to make a GIT clone or just download the code as zip file and unzip this file in a project folder like: _D:\prj\BAGTools_. 
 
 ## see also
 
