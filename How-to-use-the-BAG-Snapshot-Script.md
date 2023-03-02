@@ -1,4 +1,4 @@
-This page describes how to use the BAG20_MakeSnaphot.dms script to make a [[BAG20 MakeSnapshot]]
+This page describes how to use the BAG20_MakeSnaphot.dms script to make a [[BAG20 MakeSnapshot]].
 
 ## steps
 
