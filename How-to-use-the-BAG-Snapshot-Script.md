@@ -6,10 +6,10 @@ This page describes how to use the BAG20_MakeSnaphot.dms script to make a [[BAG2
 
 2 Configure the code lines (in the top of the BAG20_MakeSnapshot.dms scriptfile):
 
-<code>// te configureren
+<pre>// te configureren
 parameter&gt;string&lt; BAG_Date            := '20230113';
 parameter&gt;string&lt; Snapshot_Date_Input := '20230101';
-//</code>
+//</pre>
 
 Adapt the **BAG_Date** to the date for the downloaded BAG source, also configured as date in the [[BAG20 Xml2FSS]] script.
 The source FSS files for making the snapshot will now be read from the FSSDir, configured as <I>'%SourceDataDir%/BAG20/' + BAG_Date + '/fss'</I>;
