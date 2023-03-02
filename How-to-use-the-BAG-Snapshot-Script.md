@@ -24,9 +24,9 @@ The other parameters define the snapshot options, described in the next paragrap
 
 ### Geographic selection (second parameter)
 
-If the second parameter is configured to False, the snapshot is generated for the whole of the Netherlands. 
+If the second parameter is configured to _False_, the snapshot is generated for the whole of the Netherlands. 
 
-To configure a geographic selection, set this second to True. 
+To configure a geographic selection, set this second to _True_. 
 
 <details><summary> A geographic selection can be configured in two ways:</summary>
 
