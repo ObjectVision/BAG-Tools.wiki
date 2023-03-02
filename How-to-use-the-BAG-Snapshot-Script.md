@@ -58,7 +58,7 @@ The states selections can be viewed and or adapted with the data items: **typeri
 
 The default selection states are derived from the Vesta project (October 2018).
 
-### filter expected data errors (fourth parameter)
+### filter strange values, expected data errors (fourth parameter)
 
 Although the quality of the BAG increases, still data errors do occur. In the snapshot you can choose to filter out 'strange values', probable data errors. This is advised in most cases, unless you want to use the snapshot for solving data errors in the BAG.
 
