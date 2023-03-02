@@ -51,20 +51,11 @@ After solving, ignore the error(s) and reload the configuration file.
 
 ## result
 
-Based on the chosen item, you will get a full snapshot of all
-[BAG](Basis_Registratie_Adressen_en_Gebouwen,_BAG "wikilink") object
-types with additional [attributes](attribute "wikilink")/entities or
-only an address table for a specific date and optionally extent and
-states.
+Based on the chosen item, you will get a full snapshot of all BAG object types with additional attributes /entities or only an address table for a specific date and optionally extent and states.
 
-Both date and extent become subfoldernames of the resulting FSS files.
-The address table can be used for geocoding, The full snapshot can also
-be used for many applications that need a snapshot of the
-[BAG](Basis_Registratie_Adressen_en_Gebouwen,_BAG "wikilink").
+Both date and extent become subfoldernames of the resulting FSS files. The address table can be used for geocoding, The full snapshot can also
+be used for many applications that need a snapshot of the BAG.
 
-In the resulting snapshot folder als meta information is stored in a
-file called: *overzicht.txt*.
+In the resulting snapshot folder als meta information is stored in a file called: *overzicht.txt*.
 
-This file describes the number of objects selected for each
-[BAG](Basis_Registratie_Adressen_en_Gebouwen,_BAG "wikilink") object
-type and some possible errors/strange values.
+This file describes the number of objects selected for each BAG object type and some possible errors/strange values.
