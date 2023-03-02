@@ -64,13 +64,13 @@ Although the quality of the BAG increases, still data errors do occur. In the sn
 
 Configure this parameter to _True_ to filter the probable data errors and _False_ to keep the probable errors in the snapshot.
 
-The current version of the filtering, filters on tree aspects:
+<details><summary>The current version of the filtering, filters on tree aspects:</summary>
 
 1. The area of panden should be smaller than 10.0000.000 square meters, such large panden are unlikely and cause problems in deriving the woonpand_type attribute.
 2. The length and width of the panden should be smaller than 5000 meters, such panden are also unlikely.
 3. The centroid of the panden should be located in the Netherlands.
 
-Other filters can be added.
+Other filters can be added. </details>
 
 ### height information (fifth parameter)
 
