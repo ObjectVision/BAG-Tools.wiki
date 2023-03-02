@@ -4,7 +4,7 @@ This page describes how to use the BAG20_MakeSnaphot.dms script to make a [[BAG2
 
 1. Make sure your _%SourceDataDir%_/BAG/_date_/FSS folder contains FSS folders for each BAG object type, resulting from [[BAG20 Xml2FSS]].
 
-2 Configure the code lines (in the top of the BAG20_MakeSnapshot.dms scriptfile):
+2. Configure the code lines (in the top of the BAG20_MakeSnapshot.dms scriptfile):
 
 <pre>// te configureren
 parameter&lt;string&gt; BAG_Date            := '20230113';
