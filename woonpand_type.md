@@ -6,12 +6,17 @@ An example can be viewed at a [residential web mapping application](https://kl.w
 
 The resulting housing types are:
 
-- detached: building with one residential object with a residential function and no adjacent buildings with a residential function.
-- semi-detached house: building with one accommodation object with a residential function and one adjoining building with a residential function, which only adjoins 1 building with a residential function.
-- corner house: building with one accommodation object with a residential function and one adjoining building with a residential function, which adjoins several buildings with a residential function.
-- terraced house: building with one residential object with a residential function and at least two adjoining buildings with a residential function.
-- multi-family building: several accommodation units with a residential function are situated in the building.
+- **detached**: building with one residential object with a residential function and no adjacent buildings with a residential function.
+- **semi-detached house**: building with one accommodation object with a residential function and one adjoining building with a residential function, which only adjoins 1 building with a residential function.
+- **corner house**: building with one accommodation object with a residential function and one adjoining building with a residential function, which adjoins several buildings with a residential function.
+- **terraced house**: building with one residential object with a residential function and at least two adjoining buildings with a residential function.
+- **multi-family building**: several accommodation units with a residential function are situated in the building.
 
 A selection of buildings has been made that contain at least one accommodation object.
 
-## calculation 
+## calculation method
+
+The calculation of the housing type is based on:
+- the geometry of the panden and how they border to other panden
+- the number of verblijfsobjecten in the panden.
+
