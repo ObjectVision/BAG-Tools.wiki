@@ -2,11 +2,11 @@
 
 ### **BAG ToolKit:**
 
-[[BAG ToolKit]]:
-- [[BAG20 Xml2FSS]]
-- [[BAG20 MakeSnapshot]]
-  * [[How to use the BAG Snapshot Script]]
-- [[GeoCode]]
+- [[BAG ToolKit|Home]]:
+    - [[BAG20 Xml2FSS]]
+    - [[BAG20 MakeSnapshot]]
+        - [[How to use the BAG Snapshot Script]]
+    - [[GeoCode]]
 
 
 ### **BAG Topics:**
