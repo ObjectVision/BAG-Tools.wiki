@@ -53,9 +53,9 @@ After solving, ignore the error(s) and reload the configuration file.
 
 Based on the chosen item, you will get a full snapshot of all BAG object types with additional attributes /entities or only an address table for a specific date and optionally extent and states.
 
-Both date and extent become subfoldernames of the resulting FSS files. The address table can be used for geocoding, The full snapshot can also
-be used for many applications that need a snapshot of the BAG.
+Both date and extent become subfoldernames of the resulting FSS files. The address table can be used for geocoding, for instance with [[this script|GeoCode]].
+ 
+The full snapshot can also be used for many applications that need a snapshot of the BAG.
 
-In the resulting snapshot folder als meta information is stored in a file called: *overzicht.txt*.
-
+In the resulting snapshot folder also meta information is stored in a file called: *overzicht.txt*.
 This file describes the number of objects selected for each BAG object type and some possible errors/strange values.
