@@ -8,41 +8,23 @@ Snapshots can also made for:
 - with or without 'stange values' (probably data errors)
 
 Snapshots can be made in the following formats:
-- [FSS](https://github.com/ObjectVision/GeoDMS/wiki/FSS) advised if the resulting data is used in other GeoDMS projects
-- [GeoPackage](https://github.com/ObjectVision/GeoDMS/wiki/Geopackage) advised if the resulting data is used to work with also in other tools like QGIS. [[GeoParaat]] is an example of snapshots made available in GeoPackage format.  
+- [FSS](https://github.com/ObjectVision/GeoDMS/wiki/FSS): advised if the resulting data is used in other GeoDMS projects.
+- [GeoPackage](https://github.com/ObjectVision/GeoDMS/wiki/Geopackage): advised if the resulting data is used to work with also in other tools like QGIS. [[GeoParaat]] is an example of snapshots made available in GeoPackage format.  
 
 ## selection
 
-To select the state of the
-[BAG](Basis_Registratie_Adressen_en_Gebouwen,_BAG "wikilink") at a
-specfic date, we use the following three selection criteria:
+To select the snapshot of the BAG for a specific date, we use the following selection criteria:
+- The snapshot date must be **the same or later than the BEGINDATUM** field of each BAG object
+- The snapshot date must be **before the EINDDATUM** of each BAG object field or the EINDDATUM field is empty.
 
--   The snapshot date must be **the same or later than the BEGINDATUM**
-    field of each BAG object
--   The snapshot date must be **before the EINDDATUM** of each BAG
-    object field or the EINDDATUM field is empty.
-
-Due to errors in the
-[BAG](Basis_Registratie_Adressen_en_Gebouwen,_BAG "wikilink") the
-identifiers in the resulting entities of this selection process are
-still not always unique. Therefore we use a [unique](unique "wikilink")
-operation (group by) on these identifiers to force this condition.
+Due to errors in the BAG the identifiers in the resulting entities of this selection process are still not always unique. Therefore we use a [unique](https://github.com/ObjectVision/GeoDMS/wiki/Unique) function (group by) on these identifiers to force this condition.
 
 ## derived entities and attributes
 
-In a full snapshot the following additional information is calculated
-and added to the snapshot result:
+In a full snapshot the following additional information is calculated and added to the snapshot result:
 
-1.  **woonpand_type**: This uint8 [attribute](attribute "wikilink") is
-    added for each pand in the
-    [BAG](Basis_Registratie_Adressen_en_Gebouwen,_BAG "wikilink").
-    Based on the geometry of neighboring panden and the number of
-    related residential verblijfsobjecten, a type is derived.
-2.  **adres**: a new table, based on the nummeraanduidingen with all
-    address fields and a point geometry for each address. These
-    geometries are mainly derived from the verblijfsobject point
-    geometries, for ligplaatsen/standplaatsen and verblijfsobjecten with
-    polygon geometries, the centroid is used.
+1.  **woonpand_type**: This attribute is added for each pand in the BAG. Based on the geometry of neighboring _panden_ and the number of related residential verblijfsobjecten, a type is derived.
+2.  **adres**: a new table, based on the _nummeraanduidingen_ with all address fields and a point geometry for each address. These geometries are mainly derived from the verblijfsobject point geometries, for ligplaatsen/standplaatsen and verblijfsobjecten with polygon geometries, the centroid is used.
 
 Optional, if the height information [parameter](parameter "wikilink")
 is set to True (see [How to use the
