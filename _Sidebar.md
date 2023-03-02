@@ -9,7 +9,7 @@
     - [[GeoCode]]
 - [Download](https://github.com/ObjectVision/BAG-Tools)
 
-### **Related Topics:**
+### **Related Topics**
 - [[BAG]]
 - [[woonpand_type]]
 
