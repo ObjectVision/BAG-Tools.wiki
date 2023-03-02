@@ -1,4 +1,4 @@
-After processing the [[BAG]] data to [[FSS]] format with the [[BAG20 Xml2FSS]], you can start making snapshots. The BAG20 Xml2FSS is part of the [[BAG Toolkit|Home]]
+After processing the [[BAG]] data to [FSS](https://github.com/ObjectVision/GeoDMS/wiki/FSS) format with the [[BAG20 Xml2FSS]], you can start making snapshots. The BAG20 Xml2FSS is part of the [[BAG Toolkit|Home]]
 
 A snapshot is defined as a state of the BAG at a specific date, in which the identifiers of each BAG object can be used as primary keys.
 
@@ -8,7 +8,7 @@ Snapshots can also made for:
 - with or without 'stange values' (probably data errors)
 
 Snapshots can be made in the following formats:
-- [[FSS]] advised if the resulting data is used in other GeoDMS projects
+- [FSS](https://github.com/ObjectVision/GeoDMS/wiki/FSS) advised if the resulting data is used in other GeoDMS projects
 - [[GeoPackage]] advised if the resulting data is used to work with also in other tools like QGIS. [[GeoParaat]] is an example of snapshots made available in GeoPackage format.  
 
 ## selection
