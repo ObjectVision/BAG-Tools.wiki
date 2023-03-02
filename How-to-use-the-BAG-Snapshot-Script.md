@@ -22,6 +22,8 @@ After opening the BAG20_MakeSnaphot.dms script in the GeoDMS GUI, the _snapshots
 
 The other parameters define the snapshot options, described in the next paragraphs.
 
+## snapshot options configuration
+
 ### Geographic selection (second parameter)
 
 If the second parameter is configured to _False_, the snapshot is generated for the whole of the Netherlands. 
