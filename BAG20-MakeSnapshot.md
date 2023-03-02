@@ -44,7 +44,7 @@ attributes are added for each pand in the snapshot:
 
 If updating item: MaakVolledigeSnapshot or MaakAdressenTabe results in an error, check if:
 
-1. your %SourceDataDir%/BAG20/date/FSS folder contains FSS folders for each BAG object type (don't forget step 6 of the [Xml2FSS] process).
+1. your %SourceDataDir%/BAG20/date/FSS folder contains FSS folders for each BAG object type (don't forget step 6 of the [[BAG20 Xml2FSS]] process).
 2. your %SourceDataDir%/PHN folder contains a PHN_20210101.fss folder with 7 files, see also [requirements](BAG_Toolkit_1.1 "wikilink").
 
 After solving, ignore the error(s) and reload the configuration file.
