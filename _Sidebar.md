@@ -1,15 +1,15 @@
 [[images/logo_ov.png]]
 
-### **BAG ToolKit:**
+### **BAG ToolKit**
 
-- [[BAG ToolKit|Home]]:
+- [[Home]]
     - [[BAG20 Xml2FSS]]
     - [[BAG20 MakeSnapshot]]
         - [[How to use the BAG Snapshot Script]]
     - [[GeoCode]]
 
 
-### **BAG Topics:**
+### **Related Topics:**
 - [[BAG]]
 - [[woonpand_type]]
 
