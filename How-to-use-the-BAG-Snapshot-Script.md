@@ -6,8 +6,7 @@ This page describes how to use the BAG20_MakeSnaphot.dms script to make a [[BAG2
 
 2 Configure the code lines (in the top of the BAG20_MakeSnapshot.dms scriptfile):
 
-<code>
-// te configureren
+<code>// te configureren
 parameter&gt;string&lt; BAG_Date            := '20230113';
 parameter&gt;string&lt; Snapshot_Date_Input := '20230101';
 //</code>
