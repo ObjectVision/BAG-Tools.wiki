@@ -24,15 +24,15 @@ The other parameters define the snapshot options, described in the next paragrap
 
 ### Geographic selection (second parameter)
 
-If the second parameter is configured to False, the snapshot is generated for the whole of the Netherlands. To configure a geographic selection, set this second to True. 
+If the second parameter is configured to False, the snapshot is generated for the whole of the Netherlands. 
+
+To configure a geographic selection, set this second to True. 
+
 <details><summary> A geographic selection can be configured in two ways:</summary>
 
-I\) Defining a rectangle by configuring (all vbo's and related objects
-within the rectangle will be selected):
+- Defining a rectangle by configuring (all vbo's and related objects within the rectangle will be selected):
 
-the x_min, x_max, y_min and y_max [parameters](parameter "wikilink")
-for the requested extent in the [container](container "wikilink"):
-geo_selectie/pointset the label [parameter](parameter "wikilink") in
+The _x_min_, _x_max_, _y_min _and _y_max_ parameters for the requested extent in the container: geo_selectie/pointset the label [parameter](parameter "wikilink") in
 this same [container](container "wikilink"), this label will become a
 subfolder in the resulting snapshot folder II) Read a polygon from, for
 instance a [ESRI Shapefile](ESRI_Shapefile "wikilink"), by configuring
