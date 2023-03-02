@@ -101,7 +101,7 @@ To generate the snapshot double click one of the following items :
 - _MaakVolledigeSnapshot_: generates a full snapshot with all objecttypes from the BAG in the configured format (FSS, GPKG).
 - _MaakAlleenFSSAdressenTabel_: generates only the addresses table (used for [[geocoding|GeoCode]]) (FSS format only).
 
-Especially the MaakVolledigeSnapshot option can take some time.
+Especially the _MaakVolledigeSnapshot_ option can take some time.
 
 ## result
 The resulting snapshot becomes a folder in your _%SourceDataDir%_/BAG/snapshots.ext/_optional_geo_selection_name_/_date_.new folder.
