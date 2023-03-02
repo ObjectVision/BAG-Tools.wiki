@@ -6,7 +6,6 @@
   * [[How to use the BAG Snapshot Script]]
 - [[GeoCode]]
 
-[[BAG]]
-
-[[woonpand_type]]
+- [[BAG]]
+- [[woonpand_type]]
 
