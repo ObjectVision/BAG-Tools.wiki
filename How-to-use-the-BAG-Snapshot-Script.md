@@ -45,19 +45,14 @@ In both cases we advice to configure the _Label_ parameter to a clear name of yo
 
 ### Status selection (third parameter)
 
-The BAG contains (meta) information on the states of objects. Selections
-can be made on the states, for instance to exclude buildings still under
-construction.
+The BAG contains (meta) information on the states of objects. Selections can be made on the states, for instance to exclude buildings still under construction.
 
-If the third [parameter](parameter "wikilink") is configured as False,
-the snapshot is generated for all states of all objects. To configure
-with state selections, set this third [parameter](parameter "wikilink")
-to True.
+If the third parameter is configured as _False_, the snapshot is generated for all states of all objects. To configure a snapshot
+ with state selections, set this third parameter to _True_.
 
-The states selections can be configured in with the [data
-items](data_item "wikilink"):
-*typeringen/status/objecttype/elements/Values* (the default selection
-states are from [Vesta ](Vesta "wikilink")(October 2018)).
+The states selections can be configured in with the [data items](data_item "wikilink"):
+*/typeringen/status/_objecttype_/selected*. 
+The default selection states are derived from the Vesta project (October 2018).
 
 ### Filter expected data errors (fourth parameter)
 
