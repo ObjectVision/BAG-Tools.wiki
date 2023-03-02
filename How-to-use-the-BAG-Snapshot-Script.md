@@ -18,18 +18,14 @@ The **Snapshot_Date_Input** defines for which date the snapshot is made. Always 
 
 For both parameters use the _yyyymmdd_ format. In this example the BAG data was downloaded at the 13th of January 2023 from which a snapshot is made for the 1th of January 2023. 
 
-The script present six examples for generating the snapshot for the
-configured SnapShotDate, with different options. The
-[parameters](parameter "wikilink") defining these options are described
-in the next paragraphs:
+After opening the BAG20_MakeSnaphot.dms script in the GeoDMS GUI, the snapshots folder contains a set of examples for generating a snapshot, with different options. A template _MakeSnapshot_ is configured for each example with as first parameter always the date for which the snapshot is made.  
+
+The other parameters define the snapshot options, described in the next paragraphs.
 
 ### Geographic selection (second parameter)
 
-If the second [parameter](parameter "wikilink") is configured as False,
-the snapshot is generated for the whole of the Netherlands. To configure
-a geographic selection, set this second
-[parameter](parameter "wikilink") to True. A geographic selection can
-be configured in two ways:
+If the second parameter is configured to False, the snapshot is generated for the whole of the Netherlands. To configure a geographic selection, set this second to True. 
+<details><summary> A geographic selection can be configured in two ways:</summary>
 
 I\) Defining a rectangle by configuring (all vbo's and related objects
 within the rectangle will be selected):
@@ -67,6 +63,7 @@ and configure the path to the shape file used for the selection.
 -   The label [parameter](parameter "wikilink") in this same
     [container](container "wikilink"), this label will become a
     subfolder in the resulting snapshot folder
+</details>
 
 ### Status selection (third parameter)
 
