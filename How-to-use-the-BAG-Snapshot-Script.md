@@ -73,7 +73,7 @@ Other filters can be added.
 Information on the height of panden can be added to the snapshot. Configure the fourth argument to _True_ if height information is desired and to _False_ if not so.
 
 The height information is derived from the PHN (Pand Hoogtes Nederland) database, which is derived from the AHN. 
-See [requiremets](https://github.com/ObjectVision/BAG-Tools/wiki#requirements). 
+See [requirements for PHN](https://github.com/ObjectVision/BAG-Tools/wiki#requirements). 
 
 ## Generating a snapshot
 
