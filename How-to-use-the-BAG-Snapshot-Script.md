@@ -29,6 +29,7 @@ If the second parameter is configured to _False_, the snapshot is generated for 
 To configure a geographic selection, set this second to _True_. 
 
 <details><summary> A geographic selection can be configured in two ways:</summary>
+
 - Use an ESRI polygon shapefile. <BR>The easiest way is to replace the file ./data/geo_sel.shp in your project folder with the ESRI polygon shapefile you want to use for the selection. If you want to keep this file at another location, you can also adjust the StorageName configured for the _geo_selectie_ item to refer to this location.      
 
 - Defining a rectangle by configuring (all vbo's and related objects within the rectangle will be selected):<BR>
