@@ -70,20 +70,10 @@ Other filters can be added.
 
 ### Height information (fifth parameter)
 
-Information on the height of panden can be added to the snapshot.
-Configure the fourth [argument](argument "wikilink") to True if height
-information is desired and to false if not so.
+Information on the height of panden can be added to the snapshot. Configure the fourth argument to _True_ if height information is desired and to _False_ if not so.
 
-The height information is derived from the PHN (Pand Hoogtes Nederland)
-database, which is derived from the AHN 3. You need to:
-
--   download the
-    [PHN](https://www.geodms.nl/downloads/PHN/PHN_20210101.fss.zip)
--   unzip the downloaded file in your %SourceDataDir%/PHN folder, see
-    also [folders and
-    placeholders](Folders_and_Placeholders "wikilink")
-
-before a snapshot with height information can be generated.
+The height information is derived from the PHN (Pand Hoogtes Nederland) database, which is derived from the AHN. 
+See [requiremets](https://github.com/ObjectVision/BAG-Tools/wiki#requirements). 
 
 ## Generating a snapshot
 
