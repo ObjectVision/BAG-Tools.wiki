@@ -11,7 +11,7 @@ Snapshots can be made in the following formats:
 - [FSS](https://github.com/ObjectVision/GeoDMS/wiki/FSS): advised if the resulting data is used in other GeoDMS projects.
 - [GeoPackage](https://github.com/ObjectVision/GeoDMS/wiki/Geopackage): advised if the resulting data is used to work with also in other tools like QGIS. [[GeoParaat]] is an example of snapshots made available in GeoPackage format.  
 
-## selection
+## date selection
 
 To select the snapshot of the BAG for a specific date, we use the following selection criteria:
 - The snapshot date must be **the same or later than the BEGINDATUM** field of each BAG object
