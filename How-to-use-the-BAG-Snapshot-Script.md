@@ -35,40 +35,12 @@ To configure a geographic selection, set this second to _True_.
 2. Define a rectangle (all vbo's and related objects within the rectangle will be selected): <BR>
 By default this ways of selecting is in comments and not active. First uncomment the codeblock starting with _nrofrows = 1_ till the comment:<BR> 
 _// Voorbeeld voor het lezen van een geo_selectie uit een shape file_<BR>  
-And comment the codeblock starting with <I>:	StorageName     = "%ProjDir%/data/geo_sel.shp"</I> till the <I>container typeringen</I>.   
+And comment the codeblock starting with <I>:	StorageName     = "%ProjDir%/data/geo_sel.shp"</I> till <I>container typeringen</I>.   
 
-Next Set the The _x_min_, _x_max_, _y_min _and _y_max_ parameters for the requested extent in the container: geo_selectie/pointset.
- the label [parameter](parameter "wikilink") in
-this same [container](container "wikilink"), this label will become a
-subfolder in the resulting snapshot folder II) Read a polygon from, for
-instance a [ESRI Shapefile](ESRI_Shapefile "wikilink"), by configuring
-(all vbo's and related objects within the polygon will be selected):
+Next set the The _x_min_, _x_max_, _y_min _and _y_max_ parameters for the requested extent in the container: geo_selectie/pointset.
+These parameters now describe the selection rectangle to be used.
 
--   Comment (with the combination /\* starting the comments and \*/ for
-    ending) the code lines, starting from:
-
-`nrofrows = 1`
-
-until
-
-[`attribute`](attribute "wikilink")`<.>              ordinal  := id(.);`
-`       }`
-`   }`
-
--   Uncomment the code lines starting from:
-
-[`StorageName`](StorageName "wikilink")`     = "%SourceDataDir%/CBS/gem_Nieuwegein/ng.shp"`
-
-until
-
-[`attribute`](attribute "wikilink")` geometry (poly);`
-`   } `
-
-and configure the path to the shape file used for the selection.
-
--   The label [parameter](parameter "wikilink") in this same
-    [container](container "wikilink"), this label will become a
-    subfolder in the resulting snapshot folder
+In both cases we advice to configure the _Label_ parameter to a clear name of your selected area. This label will become a subfolder in the resulting snapshot folder 
 </details>
 
 ### Status selection (third parameter)
