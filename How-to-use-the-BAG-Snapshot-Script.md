@@ -1,5 +1,4 @@
-*[BAG20_MakeSnapshot](BAG20_MakeSnapshot "wikilink")* How to use the
-script
+This page describes how to use the BAG20_MakeSnaphot.dms script to make a [[BAG20 Snapshot]]
 
 ## steps
 
