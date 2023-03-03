@@ -63,10 +63,9 @@ container huistoevoeging :=  Templates/uniformeer_string(TableChopper/Domein, st
    //Templates/uniformeer_string(TableChopper/Domein, adres_splitsen/huistoevoeging);
 
 container woonplaatsnaam := Templates/uniformeer_string(TableChopper/Domein, <B><I>string(TableChopper/woonplaatsnaam)</B></I>);
-<pre>
+</pre>
 
-In these configuration rules, you can define which address fields names are used in your source file. 
-Adjust the bold italic values with the names of the address fields in your source file.
+In these configuration rules, you can define which address fields names are used in your source file. Adjust the bold italic values with the names of the address fields in your source file.
 
 ### 2. missing address fields
 
