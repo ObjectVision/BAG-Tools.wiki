@@ -3,9 +3,9 @@
 ### **BAG ToolKit**
 
 - [[Home]]
-    - [[BAG20 Xml2FSS]]
-    - [[BAG20 MakeSnapshot]]
-        - [[How to use the BAG Snapshot Script]]
+    - [[Xml2FSS|BAG20 Xml2FSS]]
+    - [[MakeSnapshot|BAG20 MakeSnapshot]]
+        - [[How to use the MakeSnapshot script]]
     - [[GeoCode]]
 - [Download](https://github.com/ObjectVision/BAG-Tools)
 
