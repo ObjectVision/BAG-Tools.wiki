@@ -42,6 +42,8 @@ This will start the geocoding process and result in your source file extended wi
 The result is stored in the file: _%LocalDataProjDir%_/resultaat.csv (default C:/LocalData/BAG/Geocode/resultaat.csv), see 
 [Folders-and-Placeholders](https://github.com/ObjectVision/GeoDMS/wiki/Folders-and-Placeholders).
 
+This [[page|How to interpret the GeoCode results]] describes how to interpret the geocoding results  
+
 ## special cases
 
 ### 1. adjust address field names in code
