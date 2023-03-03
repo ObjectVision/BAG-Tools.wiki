@@ -2,13 +2,9 @@ This page describes how to use the Geocode.dms script to [[geocode|GeoCode]] add
 
 ## steps
 
-1. Make sure you generated and adres.fss subfolder with the [[MakeSnapshot]] script.
+1. Make sure you generated and adres.fss subfolder with the [[BAG20 MakeSnapshot]] script.
 
-2\. Configure the snapshot date: Open the Geocode.dms file from the [BAG
-toolkit 2.2](BAG_Toolkit_2.2 "wikilink") or [BAG toolkit
-1.1](BAG_Toolkit_1.1 "wikilink") scripts (in the cfg subfolder of your
-chosen project folder) in a text editor. Configure the item:
-*BAG/impl/SnapshotDir*
+2. Configure the snapshot date: Open the Geocode.dms script file from the scripts (in the cfg subfolder of the [download](https://github.com/ObjectVision/BAG-Tools) in a text editor. Configure the item: *BAG/impl/SnapshotDir*
 
 [`parameter`](parameter "wikilink")<string>` SnapshotDir := '%SourceDataDir%/BAG/snapshots.ext/20160401';`
 
