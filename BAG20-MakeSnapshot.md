@@ -36,7 +36,7 @@ attributes are added for each pand in the snapshot:
 
 ## how to use the script
 
-- [[How to use the script|How to use the BAG Snapshot Script]]
+- [[How to use the MakeSnapshot Script]]
 
 ## requirements/licensing/download
 
