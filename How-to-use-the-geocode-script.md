@@ -7,7 +7,7 @@ This page describes how to use the Geocode.dms script to [[geocode|GeoCode]] add
 2. Configure the **snapshot date**: Open the _BAG.dms_ script file (in the cfg/geocode subfolder of the [download](https://github.com/ObjectVision/BAG-Tools) in a text editor. Configure the item: *BAG/impl/SnapshotDir*
 
 <pre>
-parameter&lt;string&gt; SnapshotDir := '%SourceDataDir%/BAG20/snapshots.ext/20220701';
+parameter&lt;string&gt; SnapshotDir := '%SourceDataDir%/BAG20/snapshots.ext/<I>20220701</I>';
 </pre>
 
 Adjust the date of this SnapshotDir using the format yyyymmdd to the snapshot date you made with the MakeSnapshot tool.
