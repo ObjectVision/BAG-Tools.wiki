@@ -48,21 +48,21 @@ The result is stored in the file: _%LocalDataProjDir%_/resultaat.csv (default C:
 If you need to adjust the address fields in the code, find the following configuration lines in _bron.dms_ file (in the cfg/Geocode subfolder of your download)
 
 <pre>
-container postcode_org := Templates/uniformeer_string(TableChopper/Domein, substr(Data/_**postcode**_, 0, 6));
+container postcode_org := Templates/uniformeer_string(TableChopper/Domein, substr(Data/<B><I>postcode</B></I>, 0, 6));
 ...
 container straatnaam   :=
-   Templates/uniformeer_string_straatnaam(TableChopper/Domein, const('',TableChopper/Domein));
+   Templates/uniformeer_string_straatnaam(TableChopper/Domein, <B><I>string(TableChopper/straatnaam)</B></I>));
    //Templates/uniformeer_string_straatnaam(TableChopper/Domein, adres_splitsen/straatnaam);
 
 container huisnummer     :=
-   Templates/uniformeer_string(TableChopper/Domein, string(TableChopper/huisnummer));
-   //Templates/uniformeer_string_straatnaam(TableChopper/Domein, adres_splitsen/huisnummer);
+   Templates/uniformeer_string(TableChopper/Domein, string(TableChopper/<B><I>huisnummer)</B></I>));
+   //Templates/uniformeer_string_straatnaam(TableChopper/Domein, adres_splitsen/huisnummer</B></I>);
 
-container huistoevoeging :=  Templates/uniformeer_string(TableChopper/Domein, const('',TableChopper/Domein));
+container huistoevoeging :=  Templates/uniformeer_string(TableChopper/Domein, string(TableChopper/<B><I>huistoevoeging)</B></I>));
    //Templates/uniformeer_string(TableChopper/Domein, TableChopper/data/HUISLETTER);
    //Templates/uniformeer_string(TableChopper/Domein, adres_splitsen/huistoevoeging);
 
-container woonplaatsnaam := Templates/uniformeer_string(TableChopper/Domein, const('',TableChopper/Domein));
+container woonplaatsnaam := Templates/uniformeer_string(TableChopper/Domein, <B><I>string(TableChopper/woonplaatsnaam)</B></I>);
 <pre>
 
 In these configuration rules, you can define which address fields names are used in your source file. 
