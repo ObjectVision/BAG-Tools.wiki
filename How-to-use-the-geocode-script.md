@@ -1,9 +1,8 @@
-This page describes how to use the GeoCode.dms script to [[geocode|GeoCode]] addresses.
+This page describes how to use the Geocode.dms script to [[geocode|GeoCode]] addresses.
 
 ## steps
 
-1\. Make sure you have an adres.fss subfolder in your snapshot folder,
-see [MakeSnapshot](MakeSnapshot "wikilink").
+1. Make sure you generated and adres.fss subfolder with the [[MakeSnapshot]] script.
 
 2\. Configure the snapshot date: Open the Geocode.dms file from the [BAG
 toolkit 2.2](BAG_Toolkit_2.2 "wikilink") or [BAG toolkit
