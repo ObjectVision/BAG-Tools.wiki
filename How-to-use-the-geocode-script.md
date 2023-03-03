@@ -103,7 +103,7 @@ If you can not adjust this, you can also edit the code line:
 container adres_splitsen
 {
   ...
-  attribute&lt;string&gt; adres (TableChopper/Domein):= **TableChopper/Data/adres**;
+  attribute&lt;string&gt; adres (TableChopper/Domein):= <B>TableChopper/Data/adres</B>;
 }
 </pre>
 
