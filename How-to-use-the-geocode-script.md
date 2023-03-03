@@ -58,11 +58,11 @@ container huisnummer     :=
    Templates/uniformeer_string(TableChopper/Domein, string(TableChopper/<B><I>huisnummer)</B></I>));
    //Templates/uniformeer_string_straatnaam(TableChopper/Domein, adres_splitsen/huisnummer</B></I>);
 
-container huistoevoeging :=  Templates/uniformeer_string(TableChopper/Domein, string(TableChopper/<B><I>huistoevoeging)</B></I>));
+container huistoevoeging :=  Templates/uniformeer_string(TableChopper/Domein, string(TableChopper/<B><I>huistoev)</B></I>));
    //Templates/uniformeer_string(TableChopper/Domein, TableChopper/data/HUISLETTER);
    //Templates/uniformeer_string(TableChopper/Domein, adres_splitsen/huistoevoeging);
 
-container woonplaatsnaam := Templates/uniformeer_string(TableChopper/Domein, <B><I>string(TableChopper/woonplaatsnaam)</B></I>);
+container woonplaatsnaam := Templates/uniformeer_string(TableChopper/Domein, <B><I>string(TableChopper/woonplaats)</B></I>);
 </pre>
 
 In these configuration rules, you can define which address fields names are used in your source file. Adjust the bold italic values with the names of the address fields in your source file.
