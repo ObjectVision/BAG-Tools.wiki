@@ -24,7 +24,7 @@ The BAG Toolkit consists of three tools:
 
 ### additional
 - The toolkits also contains a script called: _BAG20_ReadAndProcessSnaphot.dms_, as an example on how to read the results of a snapshot and process it for different applications. This configuration is documented [here](https://github.com/ObjectVision/GeoDMS/wiki/BAG-relate-attributes-and-make-grids-example).
-- In the \bat subfolder the _RunMultipleMakeSnapshots.bat_ shows an example how to make a set of snapshots for different dates with a batch file. 
+- In the _/bat_ subfolder the _RunMultipleMakeSnapshots.bat_ shows an example how to make a set of snapshots for different dates with a batch file. 
 
 ## requirements
 
