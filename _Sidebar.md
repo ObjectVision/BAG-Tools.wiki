@@ -7,6 +7,7 @@
     - [[MakeSnapshot|BAG20 MakeSnapshot]]
         - [[How to use the MakeSnapshot script]]
     - [[GeoCode]]
+        - [[How to use the GeoCode script]]
 - [Download](https://github.com/ObjectVision/BAG-Tools)
 
 ### **Related Topics**
