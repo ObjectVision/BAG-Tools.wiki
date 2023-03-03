@@ -28,8 +28,7 @@ In a full snapshot the following additional information is calculated and added 
 1. **[[woonpand_type]]**: This attribute is added for each pand in the BAG. Based on the geometry of neighboring _panden_ and the number of related residential verblijfsobjecten, a type is derived.
 2. **adres**: a new table, based on the _nummeraanduidingen_ with all address fields and a point geometry for each address. These geometries are mainly derived from the verblijfsobject point geometries, for ligplaatsen/standplaatsen and verblijfsobjecten with polygon geometries, the centroid is used.
 
-Optional, if the height information parameter is set to True (see [[How to use the script|How to use the BAG Snapshot Script]]), two additional
-attributes are added for each pand in the snapshot:
+Optional, if the height information parameter is set to True (see [[How to use the MakeSnapshot Script]]), two additional attributes are added for each pand in the snapshot:
 
 1. AHN_hoogte: an uint16 attribute with the height of the pand in cm, based on the 70th percentile of all AHN 3 observations in the pand polygon.
 2. AHN_inwinjaar: an uint16 attribute with the year the used AHN 3 observations for the pand were collected. For panden with a bouwjaar later than the the inwinjaar, we advice not to use the AHN_hoogte.
