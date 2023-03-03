@@ -20,20 +20,11 @@ The resulting file: resultaat.csv will contain all the information of your sourc
 This meta file which is stored in the same folder as the resultaat.csv
 file describes for each geocode level the:
 
--   **code**: used as niveau_code in resultaat.csv
--   **omschrijving**: on which address fields the match is made
--   **aantal**: the number of records in your source file matched at
-    this level
--   **gemiddeld aantal adressen**: average number of
-    [BAG](Basis_Registratie_Adressen_en_Gebouwen,_BAG "wikilink")
-    addresses used in the aggregation of this level
--   **gemiddelde variantie**: average of the sum of the variance in X
-    and Y direction of the
-    [BAG](Basis_Registratie_Adressen_en_Gebouwen,_BAG "wikilink")
-    addresses used in the aggregation of this level
--   **percentage**: the percentage of the records in your source file
-    matched at this level
--   **percentage cumulatief**: the cumulation of the percentages matched
-    up to this level
--   **aggregatie type**: the aggregation type how the X and Y
-    coordinates are aggregated for this level
+- **code**: used as niveau_code in resultaat.csv
+- **omschrijving**: on which address fields the match is made
+- **aantal**: the number of records in your source file matched at this level
+- **gemiddeld aantal adressen**: average number of BAG addresses used in the aggregation of this level
+- **gemiddelde variantie**: average of the sum of the variance in X and Y direction of the BAG addresses used in the aggregation of this level
+- **percentage**: the percentage of the records in your source file matched at this level
+- **percentage cumulatief**: the cumulation of the percentages matched up to this level
+- **aggregatie type**: the aggregation type how the X and Y coordinates are aggregated for this level
