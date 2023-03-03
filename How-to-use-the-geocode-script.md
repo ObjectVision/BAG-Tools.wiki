@@ -39,15 +39,13 @@ Save the changes you made in the configuration/source files.
 
 This will start the geocoding process and result in your source file extended with the XY coordinates and a set or meta information attributes.
 
-The result is stored in the file: _%LocalDataProjDir%_/resultaat.csv (default C:/LocalData/BAG/Geocode/resultaat.csv), see [folders and
-placeholders](Folders_and_Placeholders "wikilink").
+The result is stored in the file: _%LocalDataProjDir%_/resultaat.csv (default C:/LocalData/BAG/Geocode/resultaat.csv), see (Folders-and-Placeholders)[https://github.com/ObjectVision/GeoDMS/wiki/Folders-and-Placeholders].
 
 ## special cases
 
 ### 1. adjust address field names in code
 
-If you need to adjust the address fields in the code, go to the
-following code section:
+If you need to adjust the address fields in the code, go to the following code section:
 
 [`container`](container "wikilink")` postcode_org := Templates/uniformeer_string(...,Data/postcode);`
 `...`
@@ -61,15 +59,11 @@ following code section:
 [`container`](container "wikilink")` huisnummer     := Templates/uniformeer_string(… ,`**`TableChopper/data/huisnr`**`);`
 [`container`](container "wikilink")` huistoevoeging := Templates/uniformeer_string(… ,`**`TableChopper/data/huisnr_toev`**`);`
 
-In this section you can define which address fields names are used in
-your source file. Adjust the bold values with the names of the address
-fields in your source file.
+In this section you can define which address fields names are used in your source file. Adjust the bold values with the names of the address fields in your source file.
 
 ### 2. missing address fields
 
-The geocode tool assumes all address fields are present in your source
-file. If e.g. your sourcefile does not contain a huisletter/toevoeging
-field, adjust the code:
+The geocode tool assumes all address fields are present in your source file. If e.g. your sourcefile does not contain a huisletter/toevoeging field, adjust the code:
 
 [`container`](container "wikilink")` huistoevoeging := Templates/uniformeer_string(TableChopper/Domein, TableChopper/data/toev);`
 
@@ -85,27 +79,16 @@ strings for the [domain](domain_unit "wikilink") of the source file.
 
 ### 3. streetnames, housenumbers, houseletters and additions in one field
 
-In some source files streetnames/numbers and additions are combined in
-one field.
+In some source files streetnames/numbers and additions are combined in one field.
 
-With the tool you can split up such a composite field into it's
-components (for a small number of complex addresses this might not
-always result in correct values).
+With the tool you can split up such a composite field into it's components (for a small number of complex addresses this might not always result in correct values).
 
-The code to split up such a composite field is already available in
-bron.dms, but default in comment.
+The code to split up such a composite field is already available in bron.dms, but default in comment.
 
-To split up an address field with the name adres into it's
-street/housenumber/toevoeging, comment the current
-[expression](expression "wikilink") of the
-[containers](container "wikilink") straatnaam, huisnummer and/or
-huistoevoeging in bron.dms and uncomment the by default commented
-[expressions](expression "wikilink") for these
-[containers](container "wikilink").
+To split up an address field with the name adres into it's street/housenumber/toevoeging, comment the current [expression](expression "wikilink") of the
+[containers](container "wikilink") straatnaam, huisnummer and/or huistoevoeging in bron.dms and uncomment the by default commented [expressions](expression "wikilink") for these [containers](container "wikilink").
 
-If the name of your composite field is not adres, we advice to adjust
-this in the header of your source file. If you can not adjust this, you
-can also edit the code line:
+If the name of your composite field is not adres, we advice to adjust this in the header of your source file. If you can not adjust this, you can also edit the code line:
 
 [`container`](container "wikilink")` adres_splitsen`
 `{`
@@ -119,14 +102,8 @@ and adjust the bold label adres into the name of your composite field.
 
 If updating item: *Export/bestand* results in an error, check if:
 
-1.  your %SourceDataDir%/BAG/snapshots.ext/date folder contains an
-    adres.fss subfolder (result of the
-    [MakeSnapshot](MakeSnapshot "wikilink") process).
-2.  the item *TeGeocoderen/bron/TableChopper/BestandsNaam* refers to
-    your source file.
-3.  your source file is a valid csv file with a comma or semicolon
-    delimiter. This delimiter need to be specified for the item:
-    TeGeocoderen/bron/TableChopper/VeldScheidingsTeken
-4.  your source address field names correspond with the names used in
-    the code. If you open item: TeGeocoderen/bron you should see no red
-    items.
+1. your %SourceDataDir%/BAG/snapshots.ext/date folder contains an adres.fss subfolder (result of the [MakeSnapshot](MakeSnapshot "wikilink") process).
+2. the item *TeGeocoderen/bron/TableChopper/BestandsNaam* refers to your source file.
+3. your source file is a valid csv file with a comma or semicolon delimiter. This delimiter need to be specified for the item:
+_TeGeocoderen/bron/TableChopper/VeldScheidingsTeken_
+4. your source address field names correspond with the names used in the code. If you open item: TeGeocoderen/bron you should see no red items.
