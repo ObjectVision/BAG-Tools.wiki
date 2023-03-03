@@ -30,7 +30,7 @@ The count of the number of BAG addresses and the variance in X and Y direction a
 ## using script and interpreting results
 
 - [[How to use the geocode script]]
-- [[How to interpret the geocode  results]]
+- [[How to interpret the geocode results]]
 
 ## requirements/licensing/download
 
