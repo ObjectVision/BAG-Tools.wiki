@@ -45,21 +45,28 @@ The result is stored in the file: _%LocalDataProjDir%_/resultaat.csv (default C:
 
 ### 1. adjust address field names in code
 
-If you need to adjust the address fields in the code, go to the following code section:
+If you need to adjust the address fields in the code, find the following configuration lines in _bron.dms_ file (in the cfg/Geocode subfolder of your download)
 
-[`container`](container "wikilink")` postcode_org := Templates/uniformeer_string(...,Data/postcode);`
-`...`
-[`attribute`](attribute "wikilink")<string>` woonplaats_vervangen (TableChopper/Domein) := `
-`   MakeDefined(`
-`       rjoin(trim(data/plaats), ... , ...)`
-`      ,data/plaats`
-`      );`
-`...`
-[`container`](container "wikilink")` straatnaam     := Templates/uniformeer_string_straatnaam(...,`**`TableChopper/data/straat`**`);    `
-[`container`](container "wikilink")` huisnummer     := Templates/uniformeer_string(… ,`**`TableChopper/data/huisnr`**`);`
-[`container`](container "wikilink")` huistoevoeging := Templates/uniformeer_string(… ,`**`TableChopper/data/huisnr_toev`**`);`
+<pre>
+container postcode_org := Templates/uniformeer_string(TableChopper/Domein, substr(Data/_**postcode**_, 0, 6));
+...
+container straatnaam   :=
+   Templates/uniformeer_string_straatnaam(TableChopper/Domein, const('',TableChopper/Domein));
+   //Templates/uniformeer_string_straatnaam(TableChopper/Domein, adres_splitsen/straatnaam);
 
-In this section you can define which address fields names are used in your source file. Adjust the bold values with the names of the address fields in your source file.
+container huisnummer     :=
+   Templates/uniformeer_string(TableChopper/Domein, string(TableChopper/huisnummer));
+   //Templates/uniformeer_string_straatnaam(TableChopper/Domein, adres_splitsen/huisnummer);
+
+container huistoevoeging :=  Templates/uniformeer_string(TableChopper/Domein, const('',TableChopper/Domein));
+   //Templates/uniformeer_string(TableChopper/Domein, TableChopper/data/HUISLETTER);
+   //Templates/uniformeer_string(TableChopper/Domein, adres_splitsen/huistoevoeging);
+
+container woonplaatsnaam := Templates/uniformeer_string(TableChopper/Domein, const('',TableChopper/Domein));
+<pre>
+
+In these configuration rules, you can define which address fields names are used in your source file. 
+Adjust the bold italic values with the names of the address fields in your source file.
 
 ### 2. missing address fields
 
