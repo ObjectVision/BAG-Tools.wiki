@@ -1,4 +1,4 @@
-*[GeoCode](GeoCode "wikilink") How to use the script*
+This page describes how to use the GeoCode.dms script to [[geocode|GeoCode]] addresses.
 
 ## steps
 
