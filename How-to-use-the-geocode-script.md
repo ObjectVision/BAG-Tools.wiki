@@ -4,18 +4,16 @@ This page describes how to use the Geocode.dms script to [[geocode|GeoCode]] add
 
 1. Make sure you generated and adres.fss subfolder with the [[BAG20 MakeSnapshot]] script.
 
-2. Configure the snapshot date: Open the Geocode.dms script file from the scripts (in the cfg subfolder of the [download](https://github.com/ObjectVision/BAG-Tools) in a text editor. Configure the item: *BAG/impl/SnapshotDir*
+2. Configure the **snapshot date**: Open the _BAG.dms_ script file (in the cfg/geocode subfolder of the [download](https://github.com/ObjectVision/BAG-Tools) in a text editor. Configure the item: *BAG/impl/SnapshotDir*
 
-[`parameter`](parameter "wikilink")<string>` SnapshotDir := '%SourceDataDir%/BAG/snapshots.ext/20160401';`
+<pre>
+parameter&lt;string&gt; SnapshotDir := '%SourceDataDir%/BAG20/snapshots.ext/20220701';
+</pre>
 
-Adjust the date of this SnapshotDir using the format yyyymmdd to the
-Snapshot date you made with the [MakeSnapshot](MakeSnapshot "wikilink")
-tool.
+Adjust the date of this SnapshotDir using the format yyyymmdd to the snapshot date you made with the MakeSnapshot tool.
 
-3\. Configure the source file with the addresses to be geocoded: Open
-the bron.dms file (in the cfg/geocode subfolder of your chosen project
-folder) in a text editor. Configure the item
-*bron/TableChopper/BestandsNaam*:
+3. Configure the source file with the addresses to be geocoded: Open the bron.dms file (in the cfg/geocode subfolder of your chosen project
+folder) in a text editor. Configure the item *bron/TableChopper/BestandsNaam*:
 
 [`parameter`](parameter "wikilink")<string>` BestandsNaam := '%SourceDataDir%/BAG/xy_source/input_addresses.csv';`
 
