@@ -7,8 +7,8 @@ Make sure your _%SourceDataDir%_/BAG/_date_/FSS folder contains FSS folders for 
 Then configure the code lines (in the top of the BAG20_MakeSnapshot.dms scriptfile):
 
 <pre>// te configureren
-parameter&lt;string&gt; BAG_Date            := '20230113';
-parameter&lt;string&gt; Snapshot_Date_Input := '20230101';
+parameter&lt;string&gt; BAG_Date            := '<I>20230113</I>';
+parameter&lt;string&gt; Snapshot_Date_Input := '<I>20230101</I>';
 //</pre>
 
 Adapt the **BAG_Date** to the date for the downloaded BAG source, also configured as date in the [[BAG20 Xml2FSS]] script.
