@@ -79,7 +79,7 @@ to
 
 container huistoevoeging
 {
-   attribute&lt;string&lgt; resultaat (TableChopper/Domein) := const('', TableChopper/Domein);
+   attribute&lt;string&gt; resultaat (TableChopper/Domein) := const('', TableChopper/Domein);
 }
 
 The const function results in an array with empty strings for the domain unit of the source file.
@@ -92,22 +92,24 @@ With the tool you can split up such a composite field into it's components (for 
 
 The code to split up such a composite field is already available in bron.dms, but default in comment.
 
-To split up an address field with the name adres into it's street/housenumber/toevoeging, comment the current [expression](expression "wikilink") of the
-[containers](container "wikilink") straatnaam, huisnummer and/or huistoevoeging in bron.dms and uncomment the by default commented [expressions](expression "wikilink") for these [containers](container "wikilink").
+To split up an address field with the name adres into it's street/housenumber/toevoeging, comment the current expression of the
+containers: _straatnaam_, _huisnummer_ and/or _huistoevoeging _in _bron.dms_ and uncomment the by default commented expressions for these containers.
 
-If the name of your composite field is not adres, we advice to adjust this in the header of your source file. If you can not adjust this, you can also edit the code line:
+If the name of your composite field is not adres, we advice to adjust this in the header of your source file. 
+If you can not adjust this, you can also edit the code line:
 
-[`container`](container "wikilink")` adres_splitsen`
-`{`
-`   ...`
-`   `[`attribute`](attribute "wikilink")<string>` adres (TableChopper/Domein):= `**`TableChopper/Data/adres`**`;`
-`}`
+<pre>
+container adres_splitsen
+{
+  ...
+  attribute&lt;string&gt; adres (TableChopper/Domein):= **TableChopper/Data/adres**;
+}
 
 and adjust the bold label adres into the name of your composite field.
 
 ## troubleshooting
 
-If updating item: *Export/bestand* results in an error, check if:
+If updating the item: *Export/bestand* results in an error, check if:
 
 1. your %SourceDataDir%/BAG/snapshots.ext/date folder contains an adres.fss subfolder (result of the [MakeSnapshot](MakeSnapshot "wikilink") process).
 2. the item *TeGeocoderen/bron/TableChopper/BestandsNaam* refers to your source file.
