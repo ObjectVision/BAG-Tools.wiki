@@ -21,32 +21,25 @@ parameter&lt;string&gt; BestandsNaam := '%SourceDataDir%/adres/to_be_geocoded.cs
 to the path and filename of your source file to be geocoded.
 
 The source file needs to be a .csv text file with a header describing the address fields (see 4). The default expected delimiter for the csv
-file is the comma, a semicolon can also be used, in that case configure this for the item: *bron/TableChopper/VeldScheidingsTeken.*
+file is the semicolon (;) , a comma(,) can also be used, in that case configure ';' for the item: *bron/TableChopper/VeldScheidingsTeken.* in the same _bron.dms_ file.
 
-4\. Adjust the address field names. By default the Geocode tool assumes
-the following names for the address fields:
+4. Adjust the address field names. By default the Geocode tool assumes the following names for the address fields:
 
--   **straat** for straatnames (straatnaam)
--   **huisnr** for house numbers (huisnummer)
--   **huisnr_toev** for the combination of letter (huisletter) and
-    addition (toevoeging)
--   **plaats** for place (woonplaats)
--   **postcode** for zipcode (postcode)
+- **straat** for straatnames (straatnaam)
+- **huisnr** for house numbers (huisnummer)
+- **huisnr_toev** for the combination of letter (huisletter) and addition (toevoeging)
+- **plaats** for place (woonplaats)
+- **postcode** for zipcode (postcode)
 
-We advice to adjust the header of your source .csv file to use these
-names for the address fields. See special cases 1 if you want/need to
-adjust the names of these fields in the code.
+We advice to adjust the header of your source .csv file to use these names for the address fields. See special cases 1 if you want/need to adjust the names of these fields in the code. 
 
 Save the changes you made in the configuration/source files.
 
-5\. Double click the item: export/bestand.
+5. Double click the item: export/bestand.
 
-This will start the geocoding process and result in your source file
-extended with the XY coordinates and a set or meta information
-attributes.
+This will start the geocoding process and result in your source file extended with the XY coordinates and a set or meta information attributes.
 
-The result is stored in the file "%LocalDataProjDir%/resultaat.csv
-(default C:/LocalData/BAG/Geocode/resultaat.csv), see [folders and
+The result is stored in the file "%LocalDataProjDir%/resultaat.csv (default C:/LocalData/BAG/Geocode/resultaat.csv), see [folders and
 placeholders](Folders_and_Placeholders "wikilink").
 
 ## special cases
