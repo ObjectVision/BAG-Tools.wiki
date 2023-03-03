@@ -69,19 +69,20 @@ In these configuration rules, you can define which address fields names are used
 
 ### 2. missing address fields
 
-The geocode tool assumes all address fields are present in your source file. If e.g. your sourcefile does not contain a huisletter/toevoeging field, adjust the code:
+The geocode tool assumes the address fields are present in your source file. 
+If e.g. your sourcefile does not contain a huisletter/toevoeging field, adjust the code:
 
-[`container`](container "wikilink")` huistoevoeging := Templates/uniformeer_string(TableChopper/Domein, TableChopper/data/toev);`
+<pre>
+container huistoevoeging := Templates/uniformeer_string(TableChopper/Domein, TableChopper/data/toev);
 
 to
 
-[`container`](container "wikilink")` huistoevoeging`
-`{`
-`   `[`attribute`](attribute "wikilink")<string>` resultaat (TableChopper/Domein) := const('''', TableChopper/Domein)`
-`}`
+container huistoevoeging
+{
+   attribute&lt;string&lgt; resultaat (TableChopper/Domein) := const('', TableChopper/Domein);
+}
 
-The [const](const "wikilink") function results in an array with empty
-strings for the [domain](domain_unit "wikilink") of the source file.
+The const function results in an array with empty strings for the domain unit of the source file.
 
 ### 3. streetnames, housenumbers, houseletters and additions in one field
 
