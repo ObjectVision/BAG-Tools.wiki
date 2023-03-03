@@ -81,6 +81,7 @@ container huistoevoeging
 {
    attribute&lt;string&gt; resultaat (TableChopper/Domein) := const('', TableChopper/Domein);
 }
+</pre>
 
 The const function results in an array with empty strings for the domain unit of the source file.
 
@@ -104,6 +105,7 @@ container adres_splitsen
   ...
   attribute&lt;string&gt; adres (TableChopper/Domein):= **TableChopper/Data/adres**;
 }
+</pre>
 
 and adjust the bold label adres into the name of your composite field.
 
