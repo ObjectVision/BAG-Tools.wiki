@@ -4,7 +4,7 @@ This page describes how to use the Geocode.dms script to [[geocode|GeoCode]] add
 
 1. Make sure you generated and adres.fss subfolder with the [[BAG20 MakeSnapshot]] script.
 
-2. Configure the **snapshot date**: Open the _BAG.dms_ script file (in the cfg/Geocode subfolder of the [download](https://github.com/ObjectVision/BAG-Tools) in a text editor. Adjust the configuration of the item: *BAG/impl/SnapshotDir*
+2. Configure the **snapshot date**. Open the _BAG.dms_ script file (in the cfg/Geocode subfolder of the [download](https://github.com/ObjectVision/BAG-Tools) in a text editor. Adjust the configuration of the item: *BAG/impl/SnapshotDir*
 
 <pre>
 parameter&lt;string&gt; SnapshotDir := '%SourceDataDir%/BAG20/snapshots.ext/<I>20220701</I>';
@@ -12,7 +12,7 @@ parameter&lt;string&gt; SnapshotDir := '%SourceDataDir%/BAG20/snapshots.ext/<I>2
 
 with the you date made the snapshot for with the MakeSnapshot tool of, using the format _yyyymmdd_.
 
-3. Configure the **source file** with the addresses to be geocoded: Open the _bron.dms_ file (in the cfg/Geocode subfolder of your download) in a text editor. Configure the item *bron/BestandsNaam*:
+3. Configure the **source file** with the addresses to be geocoded. Open the _bron.dms_ file (in the cfg/Geocode subfolder of your download) in a text editor. Configure the item *bron/BestandsNaam*:
 
 <pre>
 parameter&lt;string&gt; BestandsNaam := '%SourceDataDir%/adres/to_be_geocoded.csv';
