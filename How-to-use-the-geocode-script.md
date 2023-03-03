@@ -12,17 +12,16 @@ parameter&lt;string&gt; SnapshotDir := '%SourceDataDir%/BAG20/snapshots.ext/<I>2
 
 with the you date made the snapshot for with the MakeSnapshot tool of, using the format _yyyymmdd_.
 
-3. Configure the source file with the addresses to be geocoded: Open the bron.dms file (in the cfg/geocode subfolder of your chosen project
-folder) in a text editor. Configure the item *bron/TableChopper/BestandsNaam*:
+3. Configure the **source file** with the addresses to be geocoded: Open the _bron.dms_ file (in the cfg/Geocode subfolder of your download) in a text editor. Configure the item *bron/BestandsNaam*:
 
-[`parameter`](parameter "wikilink")<string>` BestandsNaam := '%SourceDataDir%/BAG/xy_source/input_addresses.csv';`
+<pre>
+parameter&lt;string&gt; BestandsNaam := '%SourceDataDir%/adres/to_be_geocoded.csv';
+</pre>
 
 to the path and filename of your source file to be geocoded.
 
-The source file needs to be a .csv text file with a header describing
-the address fields (see 4). The default expected delimiter for the csv
-file is the comma, a semicolon can also be used, in that case configure
-this for the item: *bron/TableChopper/VeldScheidingsTeken.*
+The source file needs to be a .csv text file with a header describing the address fields (see 4). The default expected delimiter for the csv
+file is the comma, a semicolon can also be used, in that case configure this for the item: *bron/TableChopper/VeldScheidingsTeken.*
 
 4\. Adjust the address field names. By default the Geocode tool assumes
 the following names for the address fields:
