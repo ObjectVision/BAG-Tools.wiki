@@ -25,11 +25,11 @@ file is the semicolon (;) , a comma(,) can also be used, in that case configure 
 
 4. Adjust the address field names. By default the Geocode tool assumes the following names for the address fields:
 
-- **straat** for straatnames (straatnaam)
-- **huisnr** for house numbers (huisnummer)
-- **huisnr_toev** for the combination of letter (huisletter) and addition (toevoeging)
-- **plaats** for place (woonplaats)
-- **postcode** for zipcode (postcode)
+- **straat**: for straatnames (straatnaam)
+- **huisnr**: for house numbers (huisnummer)
+- **huisnr_toev**: for the combination of letter (huisletter) and addition (toevoeging)
+- **plaats**: for place (woonplaats)
+- **postcode**: for zipcode (postcode)
 
 We advice to adjust the header of your source .csv file to use these names for the address fields. See special cases 1 if you want/need to adjust the names of these fields in the code. 
 
