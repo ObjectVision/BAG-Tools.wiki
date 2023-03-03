@@ -6,6 +6,8 @@ The geocoding process will result in at least two files:
 - The _resultaat.csv_ file contains the primary information for each source address.
 - The _resultaat_meta.csv_ contains meta information per geocode level.
 
+This [[page|How to use the geocode script]] describes how to use the geocode script.
+
 ## resultaat.csv
 
 The resulting file: resultaat.csv will contain all the information of your source file with the following extra attributes:
