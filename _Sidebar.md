@@ -8,7 +8,7 @@
         - [[How to use the MakeSnapshot script]]
     - [[GeoCode]]
         - [[How to use the GeoCode script]]
-        - [[How to interpret the geocode results]]
+        - [[How to interpret the GeoCode results]]
 - [Download](https://github.com/ObjectVision/BAG-Tools)
 
 ### **Related Topics**
