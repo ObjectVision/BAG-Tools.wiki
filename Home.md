@@ -22,7 +22,7 @@ The BAG Toolkit consists of three tools:
 2. [[BAG20 MakeSnapshot]] -> To make a snapshot of the BAG at a specific date. 
 3. [[GeoCode]] -> To geocode addresses with meta information on how the results are derived. This tool we developed with the [Spinlab department of the VU](https://spinlab.vu.nl/).
 
-additional:
+### additional
 - The toolkits also contains a script called: _BAG20_ReadAndProcessSnaphot.dms_, as an example on how to read the results of a snapshot and process it for different applications. This configuration is documented [here](https://github.com/ObjectVision/GeoDMS/wiki/BAG-relate-attributes-and-make-grids-example).
 - In the \bat subfolder the _RunMultipleMakeSnapshots.bat_ shows an example how to make a set of snapshots for different dates with a batch file. 
 
