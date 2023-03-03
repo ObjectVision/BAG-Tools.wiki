@@ -39,7 +39,8 @@ Save the changes you made in the configuration/source files.
 
 This will start the geocoding process and result in your source file extended with the XY coordinates and a set or meta information attributes.
 
-The result is stored in the file: _%LocalDataProjDir%_/resultaat.csv (default C:/LocalData/BAG/Geocode/resultaat.csv), see (Folders-and-Placeholders)[https://github.com/ObjectVision/GeoDMS/wiki/Folders-and-Placeholders].
+The result is stored in the file: _%LocalDataProjDir%_/resultaat.csv (default C:/LocalData/BAG/Geocode/resultaat.csv), see 
+[Folders-and-Placeholders](https://github.com/ObjectVision/GeoDMS/wiki/Folders-and-Placeholders).
 
 ## special cases
 
