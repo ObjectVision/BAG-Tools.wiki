@@ -2,8 +2,6 @@
 
 [[images/300px-WZWKaartKennemerland.png]]
 
-**NOTE!!!: We noticed some isses related to the woonpandtypering with the latest version of the BAG-Tools, we hope to solve them soon and make a new GeoDMS version available. We advice not to use the current version of the tools to make the woonpandtypering.**
-
 The [[BAG]] Toolkit is used to model with the BAG. The current version of the toolkit works with the BAG 2.0 format. 
 
 The BAG is a rich dataset which can be used in many applications, but its exchange format ([xml](https://nl.wikipedia.org/wiki/Extensible_Markup_Language)/[gml](https://nl.wikipedia.org/wiki/Geography_Markup_Language)) is not very convenient for calculations and selections.
