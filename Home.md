@@ -28,7 +28,7 @@ The BAG Toolkit consists of three tools:
 
 ## requirements
 
-- [GeoDMS version 8.8.0](https://github.com/ObjectVision/GeoDMS/releases) or later
+- [GeoDMS version 8.8.1](https://github.com/ObjectVision/GeoDMS/releases) or later
 - Internal ram: 16 GB or more (as the BAG is a large dataset)
 - Hard disk space: 40 GB or more
 - Access rights to your LocalDataDir (default: C:\LocalData) and SourceDataDir (default: C:\SourceData). If not adjust these [placeholders](https://github.com/ObjectVision/GeoDMS/wiki/Folders-and-Placeholders) with the [GeoDMS GUI](https://github.com/ObjectVision/GeoDMS/wiki/GeoDMS-GUI): menu option > Tools > Options > Advanced tab.
