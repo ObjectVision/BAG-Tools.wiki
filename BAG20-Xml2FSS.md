@@ -1,4 +1,4 @@
-The [[BAG]] 2.0 can be downloaded (monthly update) from the [Kadaster BAG 2.0 download page](https://www.kadaster.nl/-/kosteloze-download-bag-2.0-extract).
+The [[BAG]] 2.0 can be downloaded (monthly update) from the [Kadaster BAG 2.0 download page](https://www.kadaster.nl/-/kosteloze-download-bag-2-0-extract).
 
 The download consists of a zip file with more than 3.000 xml files. Xml files are used as exchange formats but less suitable for processing.
 
