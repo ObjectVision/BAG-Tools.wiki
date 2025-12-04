@@ -1,6 +1,4 @@
-[[images/logo_ov.png]]
-
-### **BAG ToolKit**
+## **BAG ToolKit**
 
 - [[Home]]
     - [[Xml2FSS|BAG20 Xml2FSS]]
@@ -13,5 +11,5 @@
 
 ### **Related Topics**
 - [[BAG]]
-- [[woonpand_type]]
+- [[Woonpand typering]]
 
