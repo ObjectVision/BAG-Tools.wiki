@@ -1,6 +1,6 @@
 The GeoCode tool is part of the [[BAG Toolkit|Home]]
 
-The tool is used to add point geometry information ([RD coordinates](https://nl.wikipedia.org/wiki/Rijksdriehoeksco%C3%B6rdinaten)) from the [[BAG]] to administrative addresses. There are many (on line) geocode services, our the tool is useful to:
+The tool is used to add point geometry information ([RD coordinates](https://nl.wikipedia.org/wiki/Rijksdriehoeksco%C3%B6rdinaten)) from the [[BAG]] to administrative addresses, together with the CBS buurt, wijk and gemeente codes of the location and, where the match is unambiguous, the BAG address, the pand footprint and bouwjaar, the verblijfsobject surface and the pand height. It reads the stores written by [[BAG20 Xml2MMD]] and selects the state of the BAG at a configurable date itself. There are many (on line) geocode services, our the tool is useful to:
 - process csv files with (large numbers of) addresses
 - get meta information on the address fields used for each geocoding.
 
@@ -19,7 +19,7 @@ The actual geocoding is a step wise process of confronting source addresses towa
 
 For the source addresses with an exact match, the resulting XY and meta information is added. If there is no exact match, the process continues with the next geocode level, in which one or more address fields or skipped from the matching condition.
 
-In the default configuration this process continues towards the level where there is only a match with the woonplaats. See for all levels the Geocode.dms configuration file item: *niveau/volgorde*.
+In the default configuration this process continues towards the level where there is only a match with the woonplaats. See for all levels the Geocode.dms configuration file item *Classifications/level*, whose _order_ attribute lists the address fields of each level; the levels themselves are configured in _cfg/Geocode/level.dms_.
 
 Confronting source addresses towards the BAG on a subset of the address fields means confronting towards an aggregation of BAG addresses.
 

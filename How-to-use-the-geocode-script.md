@@ -1,123 +1,60 @@
 This page describes how to use the Geocode.dms script to [[geocode|GeoCode]] addresses.
 
+The script matches the addresses in a csv file against the addresses of the BAG. It reads the stores written by [[BAG20 Xml2MMD]] (the full history) and selects the state of the BAG at a reference date itself, so no snapshot is needed.
+
 ## steps
 
-1. Make sure you generated and adres.fss subfolder with the [[BAG20 MakeSnapshot]] script.
+1. Make sure you generated the MMD stores with the [[BAG20 Xml2MMD]] script.
 
-2. Configure the **snapshot date**. Open the _BAG.dms_ script file (in the cfg/Geocode subfolder of the [download](https://github.com/ObjectVision/BAG-Tools) in a text editor. Adjust the configuration of the item: *BAG/impl/SnapshotDir*
-
-<pre>
-parameter&lt;string&gt; SnapshotDir := '%SourceDataDir%/BAG20/snapshots.ext/<I>20220701</I>';
-</pre>
-
-with the you date made the snapshot for with the MakeSnapshot tool of, using the format _yyyymmdd_.
-
-3. Configure the **source file** with the addresses to be geocoded. Open the _bron.dms_ file (in the cfg/Geocode subfolder of your download) in a text editor. Configure the item *bron/BestandsNaam*:
+2. Configure the **BAG source and the reference date**. Open _Geocode.dms_ (in the cfg subfolder of the [download](https://github.com/ObjectVision/BAG-Tools)) in a text editor and adjust the items in the container _ModelParameters_:
 
 <pre>
-parameter&lt;string&gt; BestandsNaam := '%SourceDataDir%/adres/to_be_geocoded.csv';
+parameter&lt;string&gt; BAG_date        := '<I>20260108</I>';
+parameter&lt;string&gt; BAG_SnapshotDir := '%SourceDataDir%/BAG/' + BAG_date + '/mmd';
 </pre>
 
-to the path and filename of your source file to be geocoded.
+_BAG_date_ (format _yyyymmdd_) is used twice: as the reference date for which the state of the BAG is selected, and in the folder name of the stores to read. _BAG_SnapshotDir_ must point at the mmd folder written by Xml2MMD, with _nummeraanduiding.mmd_, _openbareruimte.mmd_, _woonplaats.mmd_ and the _pand_ and _vbo_ subfolders. In the downloaded configuration this item refers to a folder on our own machines; replace it with your own path.
 
-The source file needs to be a .csv text file with a header describing the address fields (see 4). The default expected delimiter for the csv
-file is the semicolon (;) , a comma(,) can also be used, in that case configure ';' for the item: *bron/TableChopper/VeldScheidingsTeken.* in the same _bron.dms_ file.
+3. Configure the **source file** with the addresses to be geocoded, in the same container:
 
-4. Adjust the **address field names** if necessary. By default the Geocode tool assumes the following names for the address fields:
+<pre>
+parameter&lt;string&gt; PathToFileToBeGeocoded := '%SourceDataDir%/adres';
+parameter&lt;string&gt; FileToBeGeocoded       := 'to_be_geocoded'; // .csv is appended later
+parameter&lt;string&gt; FieldSeparator         := ';';
+</pre>
 
-- **straat**: for straatnames (straatnaam)
-- **huisnr**: for house numbers (huisnummer)
-- **huisnr_toev**: for the combination of letter (huisletter) and addition (toevoeging)
-- **plaats**: for place (woonplaats)
-- **postcode**: for zipcode (postcode)
+The source file needs to be a .csv text file with a header line naming the address fields (see 4). The default delimiter is the semicolon (;); a comma (,) can also be used, in that case configure ',' for _FieldSeparator_.
 
-We advice to adjust the header of your source .csv file to use these names for the address fields. See special cases 1 if you want/need to adjust the names of these fields in the code. 
+4. Check the **address field names** in the header of your source file. The script looks the fields up by name, case insensitive, and accepts the following alternatives:
 
-Save the changes you made in the configuration/source files.
+- **straatnaam** or **straat**: for street names (straatnaam)
+- **huisnummer** or **huisnr**: for house numbers (huisnummer)
+- **huisletter**: for the house letter (huisletter)
+- **huisnummertoevoeging**, **toevoeging** or **huistoevoeging**: for the addition (toevoeging)
+- **postcode**: for the zip code (postcode)
+- **woonplaats**, **woonplaatsnaam** or **plaats**: for the place (woonplaats)
 
-5. Double click the item: _export/bestand_ to **geocode the addresses** and make the result file.
+A field that is missing from the header is treated as empty for every record; the matching then starts at the levels that do without it. Fields with other names are ignored, but they come back untouched in the result file. Other columns can be present in any order. We advise to adjust the header of your source csv file to these names rather than the script.
 
-This will start the geocoding process and result in your source file extended with the XY coordinates and a set or meta information attributes.
+5. Provide the **CBS region codes and pand heights** the result is enriched with, or switch them off:
+     - The buurt, wijk and gemeente codes come from the CBS gebiedsindelingen GeoPackage, read from _%RSo_DataDir%_/RegioIndelingen/cbsgebiedsindelingen_year_.gpkg, with the year configured as _CBS_RegioIndelingenJaar_. _RSo_DataDir_ is a `ConfigSettings/Overridable` setting at the bottom of _Geocode.dms_ that defaults to _%SourceDataDir%/RSopen_; set it to the folder where you keep these files.
+     - The pand heights come from the PHN stores in _%RSo_DataDir%_/Vastgoed, the year configured as _pand_hoogte_jaar_ in _cfg/Geocode/BAG.dms_, with an older PHN as fallback for panden that are not yet in it.
 
-The result is stored in the file: _%LocalDataProjDir%_/resultaat.csv (default C:/LocalData/BAG/Geocode/resultaat.csv), see 
-[Folders-and-Placeholders](https://github.com/ObjectVision/GeoDMS/wiki/Folders-and-Placeholders).
+6. Save the changes and open _Geocode.dms_ in the GeoDMS GUI. Double click the item _Results/GeocodedFile/result_ to **geocode the addresses** and write the result file.
+
+This will start the geocoding process and result in your source file extended with the XY coordinates, the CBS region codes and a set of meta information attributes.
+
+The result is stored as _%LocalDataDir%_/BAG-Tools/Result/_FileToBeGeocoded_\_Geocoded.csv (by default under C:/LocalData), see [Folders-and-Placeholders](https://github.com/ObjectVision/GeoDMS/wiki/Folders-and-Placeholders). Next to it, in _%LocalDataProjDir%_, the script writes _result_meta.csv_ with the counts per matching level and _result_per_buurt.csv_, _result_per_wijk.csv_ and _result_per_gemeente.csv_ with the counts per CBS region.
 
 This [[page|How to interpret the GeoCode results]] describes how to interpret the geocoding results.
 
-## special cases
-
-### 1. adjust address field names in code
-
-If you need to adjust the address fields in the code, find the following configuration lines in _bron.dms_ file (in the cfg/Geocode subfolder of your download)
-
-<pre>
-container postcode_org := Templates/uniformeer_string(TableChopper/Domein, substr(Data/<B><I>postcode</B></I>, 0, 6));
-...
-container straatnaam   :=
-   Templates/uniformeer_string_straatnaam(TableChopper/Domein, <B><I>string(TableChopper/straatnaam)</B></I>));
-   //Templates/uniformeer_string_straatnaam(TableChopper/Domein, adres_splitsen/straatnaam);
-
-container huisnummer     :=
-   Templates/uniformeer_string(TableChopper/Domein, string(TableChopper/<B><I>huisnummer)</B></I>));
-   //Templates/uniformeer_string_straatnaam(TableChopper/Domein, adres_splitsen/huisnummer</B></I>);
-
-container huistoevoeging :=  Templates/uniformeer_string(TableChopper/Domein, string(TableChopper/<B><I>huistoev)</B></I>));
-   //Templates/uniformeer_string(TableChopper/Domein, TableChopper/data/HUISLETTER);
-   //Templates/uniformeer_string(TableChopper/Domein, adres_splitsen/huistoevoeging);
-
-container woonplaatsnaam := Templates/uniformeer_string(TableChopper/Domein, <B><I>string(TableChopper/woonplaats)</B></I>);
-</pre>
-
-In these configuration rules, you can define which address fields names are used in your source file. Adjust the bold italic values with the names of the address fields in your source file.
-
-### 2. missing address fields
-
-The geocode tool assumes the address fields are present in your source file. 
-If e.g. your sourcefile does not contain a huisletter/toevoeging field, adjust the code:
-
-<pre>
-container huistoevoeging := Templates/uniformeer_string(TableChopper/Domein, TableChopper/data/toev);
-
-to
-
-container huistoevoeging
-{
-   attribute&lt;string&gt; resultaat (TableChopper/Domein) := const('', TableChopper/Domein);
-}
-</pre>
-
-The const function results in an array with empty strings for the domain unit of the source file.
-
-### 3. streetnames, housenumbers, houseletters and additions in one field
-
-In some source files streetnames/numbers and additions are combined in one field.
-
-With the tool you can split up such a composite field into it's components (for a small number of complex addresses this might not always result in correct values).
-
-The code to split up such a composite field is already available in bron.dms, but default in comment.
-
-To split up an address field with the name adres into it's street/housenumber/toevoeging, comment the current expression of the
-containers: _straatnaam_, _huisnummer_ and/or _huistoevoeging _in _bron.dms_ and uncomment the by default commented expressions for these containers.
-
-If the name of your composite field is not adres, we advice to adjust this in the header of your source file. 
-If you can not adjust this, you can also edit the code line:
-
-<pre>
-container adres_splitsen
-{
-  ...
-  attribute&lt;string&gt; adres (TableChopper/Domein):= <B>TableChopper/Data/adres</B>;
-}
-</pre>
-
-and adjust the bold label adres into the name of your composite field.
-
 ## troubleshooting
 
-If updating the item: *Export/bestand* results in an error, check if:
+If updating the item _Results/GeocodedFile/result_ results in an error, check if:
 
-1. your %SourceDataDir%/BAG/snapshots.ext/date folder contains an adres.fss subfolder (result of the [MakeSnapshot](MakeSnapshot "wikilink") process).
-2. the item *TeGeocoderen/bron/TableChopper/BestandsNaam* refers to your source file.
-3. your source file is a valid csv file with a comma or semicolon delimiter. This delimiter need to be specified for the item:
-_TeGeocoderen/bron/TableChopper/VeldScheidingsTeken_
-4. your source address field names correspond with the names used in the code. If you open item: TeGeocoderen/bron you should see no red items.
+1. _ModelParameters/BAG_SnapshotDir_ refers to a folder with the stores written by [[BAG20 Xml2MMD]]: _nummeraanduiding.mmd_, _openbareruimte.mmd_, _woonplaats.mmd_, and _pand/nr_stores.csv_ and _vbo/nr_stores.csv_ with their _fs_1.mmd_ ... stores.
+2. _ModelParameters/PathToFileToBeGeocoded_ and _FileToBeGeocoded_ refer to your source file, without the .csv extension in the file name.
+3. your source file is a valid csv file with the delimiter configured as _ModelParameters/FieldSeparator_, and its header uses the field names listed under step 4.
+4. the CBS GeoPackage and the PHN stores of step 5 are where _RSo_DataDir_ points.
+
+After solving, ignore the error(s) and reload the configuration file.
