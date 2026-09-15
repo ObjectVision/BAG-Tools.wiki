@@ -31,8 +31,8 @@ bag.mmd
     openbareruimte        identificatie, naam, type, woonplaats_rel, meta
     nummeraanduiding      identificatie, huisnummer, huisletter, toevoeging, postcode, typeAdresseerbaarObject,
                           openbareruimte_rel, woonplaats_rel, geometry, X, Y, straatnaam, woonplaatsnaam, meta
-    ligplaats             geometry, identificatie, nummeraanduiding_rel, meta, nevenadres
-    standplaats           geometry, identificatie, nummeraanduiding_rel, meta, nevenadres
+    ligplaats             geometry, identificatie, nummeraanduiding_rel, meta, nevenadres, BrushColor, PenColor
+    standplaats           geometry, identificatie, nummeraanduiding_rel, meta, nevenadres, BrushColor, PenColor
     pand                  geometry, identificatie, bouwjaar, woonpand_type_rel, meta, gebruiksdoelen
     vbo                   geometry, identificatie, oppervlakte, nummeraanduiding_rel, pand_rel, meta,
                           gebruiksdoelen, gerelateerdPand, nevenadres
@@ -43,6 +43,8 @@ bag.mmd
 </pre>
 
 Every identifier that can be found back with a relation has been left out: a verblijfsobject carries _pand_rel_ and _nummeraanduiding_rel_ rather than the pand and nummeraanduiding identifiers, and the pand identifier is `pand/identificatie[vbo/pand_rel]`. The _meta_ container of each object type holds the generic BAG attributes: BEGINDATUM, EINDDATUM, VOORKOMENIDENTIFICATIE, TIJDSTIPREGISTRATIE, EINDREGISTRATIE, DOCUMENTDATUM, DOCUMENTNUMMER, IS_GECONSTATEERD, and the status as a code, _status_rel_, into the status table of that object type, which carries the label and whether the status is part of the default selection.
+
+The _ligplaats_ and _standplaats_ tables carry a visualisation style of their own, a constant _BrushColor_ and _PenColor_: water blues for the ligplaatsen, which lie in the water, and sand and brown for the standplaatsen, which lie on land; both tables open as a map from the tree view. So in a map view with both layers the legend tells which colour belongs to which (issue #5). The style is written into the store by GeoDMS 20.21.0 or later; an older version writes the two parameters without their meaning, and a snapshot written before this change has none.
 
 The store is self describing: its _0Dictionary.dms_ declares all tables and attributes, so a reader opens it with an empty holder. Three units are referred to by absolute path and have to exist in the reading project under exactly these names: _/geometries/rdc_ (dpoint, RD in metres), _/eenheden/jaar_ (int16) and _/eenheden/datum_ (int32).
 
