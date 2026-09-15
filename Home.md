@@ -30,7 +30,7 @@ The tools form a pipeline: the BAG 2.0 XML extract goes into Xml2MMD, its stores
 
 ## requirements
 
-- [GeoDMS 20.20.0](https://github.com/ObjectVision/GeoDMS/releases) or later. Xml2MMD refuses an older GeoDMS through an IntegrityCheck on its root, and the snapshot stores can only be read back from 20.20.0 on, as the MMD dictionary records the tiling of the large tables since that version.
+- [GeoDMS 20.20.0](https://github.com/ObjectVision/GeoDMS/releases) or later. Xml2MMD refuses an older GeoDMS through an IntegrityCheck on its root, and the snapshot stores can only be read back from 20.20.0 on, as the MMD dictionary records the tiling of the large tables since that version. The visualisation styles and labels of the ligplaats and standplaats tables are written into the snapshot by 20.21.0 or later.
 - Internal ram: 16 GB or more (as the BAG is a large dataset). With 16 GB the conversion and the snapshot each take roughly half an hour to an hour; with more memory the memory budget of _RunXml2MMD.bat_ lets the conversion process file sets side by side.
 - Hard disk space: 40 GB or more
 - Access rights to your LocalDataDir (default: C:\LocalData) and SourceDataDir (default: C:\SourceData). If not adjust these [placeholders](https://github.com/ObjectVision/GeoDMS/wiki/Folders-and-Placeholders) with the [GeoDMS GUI](https://github.com/ObjectVision/GeoDMS/wiki/GeoDMS-GUI): menu option > Tools > Options > Advanced tab.
