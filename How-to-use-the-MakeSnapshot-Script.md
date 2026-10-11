@@ -29,6 +29,8 @@ The [[woonpand typering|Woonpand typering]] (vrijstaand, twee onder 1 kap, hoekw
 - `geos` (default): `geos_buffer_multi_polygon` and `geos_polygon_connectivity`;
 - `dms` (GeoDMS 20.20.0 or later): `dms_minkowski_sum` with an octagonal kernel and `dms_polygon_connectivity`, GeoDMS's own sweep, which accepts polygons that are not valid.
 
+Every pand is inflated by 0.2 m, so two panden up to 0.4 m apart count as neighbours. With `geos` that is a round buffer. With `dms` the octagon is drawn around that circle, so `dms` finds every neighbour that `geos` finds, plus about 0.2% more that lie 0.40 to 0.43 m apart in a diagonal direction. That can give a few panden another woonpand type. On the first 100,000 panden of a snapshot of 2026, the neighbour step took 0.2 s with `dms` and 1.3 s with `geos`.
+
 It is given on the command line through the environment variable `GEODMS_Overridable_GEO_ENGINE=dms`, or in the GeoDMS GUI under Tools > Options. The default is `geos`. The simplification of the pand geometries stays a geos operation under both settings, since the dms family has no simplify.
 
 ## snapshot options configuration
