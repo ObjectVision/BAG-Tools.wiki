@@ -9,11 +9,13 @@ The script matches the addresses in a csv file against the addresses of the BAG.
 2. Configure the **BAG source and the reference date**. Open _Geocode.dms_ (in the cfg subfolder of the [download](https://github.com/ObjectVision/BAG-Tools)) in a text editor and adjust the items in the container _ModelParameters_:
 
 <pre>
-parameter&lt;string&gt; BAG_date        := '<I>20260108</I>';
-parameter&lt;string&gt; BAG_SnapshotDir := '%SourceDataDir%/BAG/' + BAG_date + '/mmd';
+parameter&lt;string&gt; BAG_date     := '<I>20261008</I>';
+parameter&lt;string&gt; BAG_StoreDir := '%BAG_DIR%/BAG_' + BAG_date + '_History';
 </pre>
 
-_BAG_date_ (format _yyyymmdd_) is used twice: as the reference date for which the state of the BAG is selected, and in the folder name of the stores to read. _BAG_SnapshotDir_ must point at the mmd folder written by Xml2MMD, with _nummeraanduiding.mmd_, _openbareruimte.mmd_, _woonplaats.mmd_ and the _pand_ and _vbo_ subfolders. In the downloaded configuration this item refers to a folder on our own machines; replace it with your own path.
+_BAG_date_ (format _yyyymmdd_) is used twice: as the reference date for which the state of the BAG is selected, and in the folder name of the stores to read. _BAG_StoreDir_ must point at the history folder written by Xml2MMD, which holds one store per object type: _nummeraanduiding.mmd_, _openbareruimte.mmd_, _woonplaats.mmd_, _pand.mmd_, _vbo.mmd_ and the two plaats stores. _BAG_DIR_ is an overridable setting at the bottom of _Geocode.dms_, by default _%SourceDataDir%/BAG_; point it at the folder where your history stores live rather than editing the path here.
+
+The store has to come from the current Xml2MMD. An older delivery is laid out differently, with the geometry in millimetres and the status as a string instead of a classification, and the geocoder then stops with `Unknown identifier 'selection/identificatie'`. That message names the last link, not the cause; the first `[E]` line in the log says which store or item could not be read.
 
 3. Configure the **source file** with the addresses to be geocoded, in the same container:
 
@@ -52,7 +54,7 @@ This [[page|How to interpret the GeoCode results]] describes how to interpret th
 
 If updating the item _Results/GeocodedFile/result_ results in an error, check if:
 
-1. _ModelParameters/BAG_SnapshotDir_ refers to a folder with the stores written by [[BAG20 Xml2MMD]]: _nummeraanduiding.mmd_, _openbareruimte.mmd_, _woonplaats.mmd_, and _pand/nr_stores.csv_ and _vbo/nr_stores.csv_ with their _fs_1.mmd_ ... stores.
+1. _ModelParameters/BAG_StoreDir_ refers to a history folder with the stores written by the current [[BAG20 Xml2MMD]]: _nummeraanduiding.mmd_, _openbareruimte.mmd_, _woonplaats.mmd_, _pand.mmd_ and _vbo.mmd_, each one store per object type.
 2. _ModelParameters/PathToFileToBeGeocoded_ and _FileToBeGeocoded_ refer to your source file, without the .csv extension in the file name.
 3. your source file is a valid csv file with the delimiter configured as _ModelParameters/FieldSeparator_, and its header uses the field names listed under step 4.
 4. the CBS GeoPackage and the PHN stores of step 5 are where _RSo_DataDir_ points.
