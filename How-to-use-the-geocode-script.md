@@ -2,6 +2,8 @@ This page describes how to use the Geocode.dms script to [[geocode|GeoCode]] add
 
 The script matches the addresses in a csv file against the addresses of the BAG. It reads the stores written by [[BAG20 Xml2MMD]] (the full history) and selects the state of the BAG at a reference date itself, so no snapshot is needed.
 
+The configuration requires GeoDMS 20.23.1 or later: its root container carries the IntegrityCheck `GeoDMSVersion() >= 20.23`, so an older version stops with `IntegrityCheck : 'GeoDMSVersion() >= 20.23' is not true` before anything is read.
+
 ## steps
 
 1. Make sure you generated the MMD stores with the [[BAG20 Xml2MMD]] script.
@@ -15,7 +17,7 @@ parameter&lt;string&gt; BAG_StoreDir := '%BAG_DIR%/BAG_' + BAG_date + '_History'
 
 _BAG_date_ (format _yyyymmdd_) is used twice: as the reference date for which the state of the BAG is selected, and in the folder name of the stores to read. _BAG_StoreDir_ must point at the history folder written by Xml2MMD, which holds one store per object type: _nummeraanduiding.mmd_, _openbareruimte.mmd_, _woonplaats.mmd_, _pand.mmd_, _vbo.mmd_ and the two plaats stores. _BAG_DIR_ is an overridable setting at the bottom of _Geocode.dms_, by default _%SourceDataDir%/BAG_; point it at the folder where your history stores live rather than editing the path here.
 
-The store has to come from the current Xml2MMD. An older delivery is laid out differently, with the geometry in millimetres and the status as a string instead of a classification, and the geocoder then stops with `Unknown identifier 'selection/identificatie'`. That message names the last link, not the cause; the first `[E]` line in the log says which store or item could not be read.
+The store has to come from the current Xml2MMD. An older one is laid out differently, with the identificatie and the status as strings where a `uint64` and a classification are expected, and with other item names in the vbo store, and the geocoder then stops with `Unknown identifier 'selection/identificatie'`. That message names the last link, not the cause; the first `[E]` line in the log says which store or item could not be read.
 
 3. Configure the **source file** with the addresses to be geocoded, in the same container:
 
