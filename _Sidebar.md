@@ -1,4 +1,6 @@
-## **BAG ToolKit**
+[[images/logo_ov.png]]
+
+### **BAG ToolKit**
 
 - [[Home]]
     - [[Xml2MMD|BAG20 Xml2MMD]]

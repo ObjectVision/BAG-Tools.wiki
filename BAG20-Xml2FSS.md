@@ -1,4 +1,4 @@
-The BAG20 Xml2FSS tool has been renamed to [[BAG20 Xml2MMD]], after the storage format it writes since 2026: [MMD](https://github.com/ObjectVision/GeoDMS/wiki/MMD) stores in RD metres instead of [FSS](https://github.com/ObjectVision/GeoDMS/wiki/FSS) files in millimetres.
+The BAG20 Xml2FSS tool has been renamed to [[BAG20 Xml2MMD]], after the storage format it writes since 2026: [MMD](https://github.com/ObjectVision/GeoDMS/wiki/MMD) stores instead of [FSS](https://github.com/ObjectVision/GeoDMS/wiki/FSS) files.
 
 See [[BAG20 Xml2MMD]] for the current documentation.
 

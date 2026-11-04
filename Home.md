@@ -18,21 +18,20 @@ The snapshot also gives every address (nummeraanduiding) a point geometry in [RD
 
 The BAG Toolkit consists of three tools:
 
-1. [[BAG20 Xml2MMD]] -> To make the BAG available in a format suitable for modelling: one [MMD](https://github.com/ObjectVision/GeoDMS/wiki/MMD) store per BAG object type, with the full history. Until 2026 this tool was called BAG20 Xml2FSS, after the storage format it wrote then.
-2. [[BAG20 MakeSnapshot]] -> To make a snapshot of the BAG at a specific date: one store, _bag.mmd_, with all object types, the relations between them, the derived attributes and the classifications, or a GeoPackage.
+1. [[BAG20 Xml2MMD]] -> To make the BAG available in a format suitable for modelling: one [MMD](https://github.com/ObjectVision/GeoDMS/wiki/MMD) store per object type, with the full history. Until 2026 this tool was called BAG20 Xml2FSS, after the storage format it wrote then.
+2. [[BAG20 MakeSnapshot]] -> To make a snapshot of the BAG at a specific date from those stores: one store, _bag.mmd_, with all object types, the relations between them, the derived attributes and the code tables, or a GeoPackage.
 3. [[GeoCode]] -> To geocode addresses with meta information on how the results are derived. This tool we developed with the [Spinlab department of the VU](https://spinlab.vu.nl/).
 
 The tools form a pipeline: the BAG 2.0 XML extract goes into Xml2MMD, its stores go into MakeSnapshot, and the snapshot goes into your own project. GeoCode reads the Xml2MMD stores directly, as it selects its own reference date.
 
 ### additional
-- The toolkit also contains a script called _BAG20_ReadAndProcessSnaphot.dms_, as an example on how to read a snapshot and process it for different applications: it opens _bag.mmd_ and relates verblijfsobjecten to panden and addresses, and it is documented [here](https://github.com/ObjectVision/GeoDMS/wiki/BAG-relate-attributes-and-make-grids-example).
-- In the _/bat_ subfolder, _RunXml2MMD.bat_ runs the conversion from the command line in one GeoDmsRun process under a memory budget, see [[BAG20 Xml2MMD]]. _RunMultipleMakeSnapshots.bat_ is an older example of making a series of snapshots for different dates with the environment variable _snapshot_date_env_; adapt its GeoDMS path and item names before use.
+- In the _/bat_ subfolder, _RunXml2MMD.bat_ runs the conversion from the command line in two GeoDmsRun processes under a memory budget, see [[BAG20 Xml2MMD]]. _RunMultipleMakeSnapshots.bat_ makes a series of snapshots from the same stores, one per reference date, through the environment variable _snapshot_date_env_; adapt its list of dates and the BAG_Date in the configuration.
 
 ## requirements
 
-- [GeoDMS 20.20.0](https://github.com/ObjectVision/GeoDMS/releases) or later. Xml2MMD refuses an older GeoDMS through an IntegrityCheck on its root, and the snapshot stores can only be read back from 20.20.0 on, as the MMD dictionary records the tiling of the large tables since that version. The visualisation styles and labels of the ligplaats and standplaats tables are written into the snapshot by 20.21.0 or later.
-- Internal ram: 16 GB or more (as the BAG is a large dataset). With 16 GB the conversion and the snapshot each take roughly half an hour to an hour; with more memory the memory budget of _RunXml2MMD.bat_ lets the conversion process file sets side by side.
-- Hard disk space: 40 GB or more
+- [GeoDMS version 20.23.1](https://github.com/ObjectVision/GeoDMS/releases) or later. All three configurations refuse an older GeoDMS through an IntegrityCheck on their root container.
+- Internal ram: 16 GB or more (as the BAG is a large dataset). The conversion runs under a memory budget, see [[BAG20 Xml2MMD]].
+- Hard disk space: 120 GB or more during the conversion, of which 90 GB for the unpacked xml; the stores take 8 GB and a snapshot a few GB
 - Access rights to your LocalDataDir (default: C:\LocalData) and SourceDataDir (default: C:\SourceData). If not adjust these [placeholders](https://github.com/ObjectVision/GeoDMS/wiki/Folders-and-Placeholders) with the [GeoDMS GUI](https://github.com/ObjectVision/GeoDMS/wiki/GeoDMS-GUI): menu option > Tools > Options > Advanced tab.
 - For height information in a snapshot, download the [**PHN**](https://www.geodms.nl/downloads/PHN/PHN_20230101.fss.zip) and unzip it in your _%SourceDataDir%_/PHN folder. PHN stands for: Pand Hoogte Nederland, based on the [AHN4](https://www.ahn.nl/ahn-4).
 
